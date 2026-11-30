@@ -1,0 +1,4695 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "min",
+            "start": 299,
+            "end": 302
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 309,
+                "end": 317
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "ZonedDateTime",
+                "start": 318,
+                "end": 331
+              },
+              "optional": false,
+              "computed": false,
+              "start": 309,
+              "end": 331
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": null,
+                  "raw": "8_640_000_000_000_000_000_000n",
+                  "bigint": "8640000000000000000000",
+                  "start": 333,
+                  "end": 363
+                },
+                "prefix": true,
+                "start": 332,
+                "end": 363
+              },
+              {
+                "type": "Literal",
+                "value": "UTC",
+                "raw": "\"UTC\"",
+                "start": 365,
+                "end": 370
+              }
+            ],
+            "start": 305,
+            "end": 371
+          },
+          "start": 299,
+          "end": 371
+        }
+      ],
+      "start": 293,
+      "end": 372
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "max",
+            "start": 379,
+            "end": 382
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 389,
+                "end": 397
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "ZonedDateTime",
+                "start": 398,
+                "end": 411
+              },
+              "optional": false,
+              "computed": false,
+              "start": 389,
+              "end": 411
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": null,
+                "raw": "8_640_000_000_000_000_000_000n",
+                "bigint": "8640000000000000000000",
+                "start": 412,
+                "end": 442
+              },
+              {
+                "type": "Literal",
+                "value": "UTC",
+                "raw": "\"UTC\"",
+                "start": 444,
+                "end": 449
+              }
+            ],
+            "start": 385,
+            "end": 450
+          },
+          "start": 379,
+          "end": 450
+        }
+      ],
+      "start": 373,
+      "end": 451
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "justBeforeMax",
+            "start": 458,
+            "end": 471
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 478,
+                "end": 486
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "ZonedDateTime",
+                "start": 487,
+                "end": 500
+              },
+              "optional": false,
+              "computed": false,
+              "start": 478,
+              "end": 500
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": null,
+                "raw": "8_639_999_999_999_999_999_999n",
+                "bigint": "8639999999999999999999",
+                "start": 501,
+                "end": 531
+              },
+              {
+                "type": "Literal",
+                "value": "UTC",
+                "raw": "\"UTC\"",
+                "start": 533,
+                "end": 538
+              }
+            ],
+            "start": 474,
+            "end": 539
+          },
+          "start": 458,
+          "end": 539
+        }
+      ],
+      "start": 452,
+      "end": 540
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "justAfterMin",
+            "start": 547,
+            "end": 559
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 566,
+                "end": 574
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "ZonedDateTime",
+                "start": 575,
+                "end": 588
+              },
+              "optional": false,
+              "computed": false,
+              "start": 566,
+              "end": 588
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": null,
+                  "raw": "8_639_999_999_999_999_999_999n",
+                  "bigint": "8639999999999999999999",
+                  "start": 590,
+                  "end": 620
+                },
+                "prefix": true,
+                "start": 589,
+                "end": 620
+              },
+              {
+                "type": "Literal",
+                "value": "UTC",
+                "raw": "\"UTC\"",
+                "start": 622,
+                "end": 627
+              }
+            ],
+            "start": 562,
+            "end": 628
+          },
+          "start": 547,
+          "end": 628
+        }
+      ],
+      "start": 541,
+      "end": 629
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "halfRoundingModes",
+            "start": 637,
+            "end": 654
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": "halfCeil",
+                "raw": "\"halfCeil\"",
+                "start": 658,
+                "end": 668
+              },
+              {
+                "type": "Literal",
+                "value": "halfFloor",
+                "raw": "\"halfFloor\"",
+                "start": 670,
+                "end": 681
+              },
+              {
+                "type": "Literal",
+                "value": "halfExpand",
+                "raw": "\"halfExpand\"",
+                "start": 683,
+                "end": 695
+              },
+              {
+                "type": "Literal",
+                "value": "halfTrunc",
+                "raw": "\"halfTrunc\"",
+                "start": 697,
+                "end": 708
+              },
+              {
+                "type": "Literal",
+                "value": "halfEven",
+                "raw": "\"halfEven\"",
+                "start": 710,
+                "end": 720
+              }
+            ],
+            "start": 657,
+            "end": 721
+          },
+          "start": 637,
+          "end": 721
+        }
+      ],
+      "start": 631,
+      "end": 722
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "allRoundingModes",
+            "start": 729,
+            "end": 745
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "ceil",
+                    "raw": "\"ceil\"",
+                    "start": 749,
+                    "end": 755
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "floor",
+                    "raw": "\"floor\"",
+                    "start": 757,
+                    "end": 764
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "expand",
+                    "raw": "\"expand\"",
+                    "start": 766,
+                    "end": 774
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "trunc",
+                    "raw": "\"trunc\"",
+                    "start": 776,
+                    "end": 783
+                  }
+                ],
+                "start": 748,
+                "end": 784
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "concat",
+                "start": 785,
+                "end": 791
+              },
+              "optional": false,
+              "computed": false,
+              "start": 748,
+              "end": 791
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "halfRoundingModes",
+                "start": 792,
+                "end": 809
+              }
+            ],
+            "optional": false,
+            "start": 748,
+            "end": 810
+          },
+          "start": 729,
+          "end": 810
+        }
+      ],
+      "start": 723,
+      "end": 811
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "towardMaxRoundingModes",
+            "start": 818,
+            "end": 840
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "ceil",
+                    "raw": "\"ceil\"",
+                    "start": 844,
+                    "end": 850
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "expand",
+                    "raw": "\"expand\"",
+                    "start": 852,
+                    "end": 860
+                  }
+                ],
+                "start": 843,
+                "end": 861
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "concat",
+                "start": 862,
+                "end": 868
+              },
+              "optional": false,
+              "computed": false,
+              "start": 843,
+              "end": 868
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "halfRoundingModes",
+                "start": 869,
+                "end": 886
+              }
+            ],
+            "optional": false,
+            "start": 843,
+            "end": 887
+          },
+          "start": 818,
+          "end": 887
+        }
+      ],
+      "start": 812,
+      "end": 888
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "towardMinRoundingModes",
+            "start": 895,
+            "end": 917
+          },
+          "init": {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "floor",
+                    "raw": "\"floor\"",
+                    "start": 921,
+                    "end": 928
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "trunc",
+                    "raw": "\"trunc\"",
+                    "start": 930,
+                    "end": 937
+                  }
+                ],
+                "start": 920,
+                "end": 938
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "concat",
+                "start": 939,
+                "end": 945
+              },
+              "optional": false,
+              "computed": false,
+              "start": 920,
+              "end": 945
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "halfRoundingModes",
+                "start": 946,
+                "end": 963
+              }
+            ],
+            "optional": false,
+            "start": 920,
+            "end": 964
+          },
+          "start": 895,
+          "end": 964
+        }
+      ],
+      "start": 889,
+      "end": 965
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "noDecimalCases",
+            "start": 973,
+            "end": 987
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "smallestUnit second",
+                    "raw": "\"smallestUnit second\"",
+                    "start": 995,
+                    "end": 1016
+                  },
+                  {
+                    "type": "ObjectExpression",
+                    "properties": [
+                      {
+                        "type": "Property",
+                        "kind": "init",
+                        "key": {
+                          "type": "Identifier",
+                          "name": "smallestUnit",
+                          "start": 1020,
+                          "end": 1032
+                        },
+                        "value": {
+                          "type": "Literal",
+                          "value": "second",
+                          "raw": "\"second\"",
+                          "start": 1034,
+                          "end": 1042
+                        },
+                        "method": false,
+                        "shorthand": false,
+                        "computed": false,
+                        "start": 1020,
+                        "end": 1042
+                      }
+                    ],
+                    "start": 1018,
+                    "end": 1044
+                  }
+                ],
+                "start": 994,
+                "end": 1045
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "fractionalSecondDigits 0",
+                    "raw": "\"fractionalSecondDigits 0\"",
+                    "start": 1050,
+                    "end": 1076
+                  },
+                  {
+                    "type": "ObjectExpression",
+                    "properties": [
+                      {
+                        "type": "Property",
+                        "kind": "init",
+                        "key": {
+                          "type": "Identifier",
+                          "name": "fractionalSecondDigits",
+                          "start": 1080,
+                          "end": 1102
+                        },
+                        "value": {
+                          "type": "Literal",
+                          "value": 0,
+                          "raw": "0",
+                          "start": 1104,
+                          "end": 1105
+                        },
+                        "method": false,
+                        "shorthand": false,
+                        "computed": false,
+                        "start": 1080,
+                        "end": 1105
+                      }
+                    ],
+                    "start": 1078,
+                    "end": 1107
+                  }
+                ],
+                "start": 1049,
+                "end": 1108
+              }
+            ],
+            "start": 990,
+            "end": 1111
+          },
+          "start": 973,
+          "end": 1111
+        }
+      ],
+      "start": 967,
+      "end": 1112
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "decimalCases",
+            "start": 1119,
+            "end": 1131
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "smallestUnit millisecond",
+                    "raw": "\"smallestUnit millisecond\"",
+                    "start": 1139,
+                    "end": 1165
+                  },
+                  {
+                    "type": "ObjectExpression",
+                    "properties": [
+                      {
+                        "type": "Property",
+                        "kind": "init",
+                        "key": {
+                          "type": "Identifier",
+                          "name": "smallestUnit",
+                          "start": 1169,
+                          "end": 1181
+                        },
+                        "value": {
+                          "type": "Literal",
+                          "value": "millisecond",
+                          "raw": "\"millisecond\"",
+                          "start": 1183,
+                          "end": 1196
+                        },
+                        "method": false,
+                        "shorthand": false,
+                        "computed": false,
+                        "start": 1169,
+                        "end": 1196
+                      }
+                    ],
+                    "start": 1167,
+                    "end": 1198
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 3,
+                    "raw": "3",
+                    "start": 1200,
+                    "end": 1201
+                  }
+                ],
+                "start": 1138,
+                "end": 1202
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "smallestUnit microsecond",
+                    "raw": "\"smallestUnit microsecond\"",
+                    "start": 1207,
+                    "end": 1233
+                  },
+                  {
+                    "type": "ObjectExpression",
+                    "properties": [
+                      {
+                        "type": "Property",
+                        "kind": "init",
+                        "key": {
+                          "type": "Identifier",
+                          "name": "smallestUnit",
+                          "start": 1237,
+                          "end": 1249
+                        },
+                        "value": {
+                          "type": "Literal",
+                          "value": "microsecond",
+                          "raw": "\"microsecond\"",
+                          "start": 1251,
+                          "end": 1264
+                        },
+                        "method": false,
+                        "shorthand": false,
+                        "computed": false,
+                        "start": 1237,
+                        "end": 1264
+                      }
+                    ],
+                    "start": 1235,
+                    "end": 1266
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 6,
+                    "raw": "6",
+                    "start": 1268,
+                    "end": 1269
+                  }
+                ],
+                "start": 1206,
+                "end": 1270
+              }
+            ],
+            "start": 1134,
+            "end": 1273
+          },
+          "start": 1119,
+          "end": 1273
+        }
+      ],
+      "start": 1113,
+      "end": 1274
+    },
+    {
+      "type": "ForStatement",
+      "init": {
+        "type": "VariableDeclaration",
+        "kind": "let",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "digits",
+              "start": 1284,
+              "end": 1290
+            },
+            "init": {
+              "type": "Literal",
+              "value": 1,
+              "raw": "1",
+              "start": 1293,
+              "end": 1294
+            },
+            "start": 1284,
+            "end": 1294
+          }
+        ],
+        "start": 1280,
+        "end": 1294
+      },
+      "test": {
+        "type": "BinaryExpression",
+        "left": {
+          "type": "Identifier",
+          "name": "digits",
+          "start": 1296,
+          "end": 1302
+        },
+        "operator": "<=",
+        "right": {
+          "type": "Literal",
+          "value": 8,
+          "raw": "8",
+          "start": 1306,
+          "end": 1307
+        },
+        "start": 1296,
+        "end": 1307
+      },
+      "update": {
+        "type": "UpdateExpression",
+        "operator": "++",
+        "prefix": false,
+        "argument": {
+          "type": "Identifier",
+          "name": "digits",
+          "start": 1309,
+          "end": 1315
+        },
+        "start": 1309,
+        "end": 1317
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "decimalCases",
+                  "start": 1323,
+                  "end": 1335
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "push",
+                  "start": 1336,
+                  "end": 1340
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1323,
+                "end": 1340
+              },
+              "arguments": [
+                {
+                  "type": "ArrayExpression",
+                  "elements": [
+                    {
+                      "type": "TemplateLiteral",
+                      "quasis": [
+                        {
+                          "type": "TemplateElement",
+                          "value": {
+                            "raw": "fractionalSecondDigits ",
+                            "cooked": "fractionalSecondDigits "
+                          },
+                          "tail": false,
+                          "start": 1343,
+                          "end": 1366
+                        },
+                        {
+                          "type": "TemplateElement",
+                          "value": {
+                            "raw": "",
+                            "cooked": ""
+                          },
+                          "tail": true,
+                          "start": 1375,
+                          "end": 1375
+                        }
+                      ],
+                      "expressions": [
+                        {
+                          "type": "Identifier",
+                          "name": "digits",
+                          "start": 1368,
+                          "end": 1374
+                        }
+                      ],
+                      "start": 1342,
+                      "end": 1376
+                    },
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "fractionalSecondDigits",
+                            "start": 1380,
+                            "end": 1402
+                          },
+                          "value": {
+                            "type": "Identifier",
+                            "name": "digits",
+                            "start": 1404,
+                            "end": 1410
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1380,
+                          "end": 1410
+                        }
+                      ],
+                      "start": 1378,
+                      "end": 1412
+                    },
+                    {
+                      "type": "Identifier",
+                      "name": "digits",
+                      "start": 1414,
+                      "end": 1420
+                    }
+                  ],
+                  "start": 1341,
+                  "end": 1421
+                }
+              ],
+              "optional": false,
+              "start": 1323,
+              "end": 1422
+            },
+            "start": 1323,
+            "end": 1423
+          }
+        ],
+        "start": 1319,
+        "end": 1425
+      },
+      "start": 1275,
+      "end": 1425
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "noRoundingCases",
+            "start": 1559,
+            "end": 1574
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "smallestUnit nanosecond",
+                    "raw": "\"smallestUnit nanosecond\"",
+                    "start": 1582,
+                    "end": 1607
+                  },
+                  {
+                    "type": "ObjectExpression",
+                    "properties": [
+                      {
+                        "type": "Property",
+                        "kind": "init",
+                        "key": {
+                          "type": "Identifier",
+                          "name": "smallestUnit",
+                          "start": 1611,
+                          "end": 1623
+                        },
+                        "value": {
+                          "type": "Literal",
+                          "value": "nanosecond",
+                          "raw": "\"nanosecond\"",
+                          "start": 1625,
+                          "end": 1637
+                        },
+                        "method": false,
+                        "shorthand": false,
+                        "computed": false,
+                        "start": 1611,
+                        "end": 1637
+                      }
+                    ],
+                    "start": 1609,
+                    "end": 1639
+                  }
+                ],
+                "start": 1581,
+                "end": 1640
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "fractionalSecondDigits 9",
+                    "raw": "\"fractionalSecondDigits 9\"",
+                    "start": 1645,
+                    "end": 1671
+                  },
+                  {
+                    "type": "ObjectExpression",
+                    "properties": [
+                      {
+                        "type": "Property",
+                        "kind": "init",
+                        "key": {
+                          "type": "Identifier",
+                          "name": "fractionalSecondDigits",
+                          "start": 1675,
+                          "end": 1697
+                        },
+                        "value": {
+                          "type": "Literal",
+                          "value": 9,
+                          "raw": "9",
+                          "start": 1699,
+                          "end": 1700
+                        },
+                        "method": false,
+                        "shorthand": false,
+                        "computed": false,
+                        "start": 1675,
+                        "end": 1700
+                      }
+                    ],
+                    "start": 1673,
+                    "end": 1702
+                  }
+                ],
+                "start": 1644,
+                "end": 1703
+              }
+            ],
+            "start": 1577,
+            "end": 1706
+          },
+          "start": 1559,
+          "end": 1706
+        }
+      ],
+      "start": 1553,
+      "end": 1707
+    },
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "roundingMode",
+              "start": 1720,
+              "end": 1732
+            },
+            "init": null,
+            "start": 1720,
+            "end": 1732
+          }
+        ],
+        "start": 1714,
+        "end": 1732
+      },
+      "right": {
+        "type": "Identifier",
+        "name": "allRoundingModes",
+        "start": 1736,
+        "end": 1752
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 1758,
+                  "end": 1764
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 1765,
+                  "end": 1774
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1758,
+                "end": 1774
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "min",
+                      "start": 1780,
+                      "end": 1783
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "toString",
+                      "start": 1784,
+                      "end": 1792
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 1780,
+                    "end": 1792
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "smallestUnit",
+                            "start": 1795,
+                            "end": 1807
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "minute",
+                            "raw": "\"minute\"",
+                            "start": 1809,
+                            "end": 1817
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1795,
+                          "end": 1817
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 1819,
+                            "end": 1831
+                          },
+                          "value": {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 1819,
+                            "end": 1831
+                          },
+                          "method": false,
+                          "shorthand": true,
+                          "computed": false,
+                          "start": 1819,
+                          "end": 1831
+                        }
+                      ],
+                      "start": 1793,
+                      "end": 1833
+                    }
+                  ],
+                  "optional": false,
+                  "start": 1780,
+                  "end": 1834
+                },
+                {
+                  "type": "Literal",
+                  "value": "-271821-04-20T00:00+00:00[UTC]",
+                  "raw": "\"-271821-04-20T00:00+00:00[UTC]\"",
+                  "start": 1840,
+                  "end": 1872
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "smallestUnit minute with roundingMode ",
+                        "cooked": "smallestUnit minute with roundingMode "
+                      },
+                      "tail": false,
+                      "start": 1879,
+                      "end": 1917
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": " at the minimum",
+                        "cooked": " at the minimum"
+                      },
+                      "tail": true,
+                      "start": 1932,
+                      "end": 1947
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 1919,
+                      "end": 1931
+                    }
+                  ],
+                  "start": 1878,
+                  "end": 1948
+                }
+              ],
+              "optional": false,
+              "start": 1758,
+              "end": 1953
+            },
+            "start": 1758,
+            "end": 1954
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 1957,
+                  "end": 1963
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 1964,
+                  "end": 1973
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1957,
+                "end": 1973
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "max",
+                      "start": 1979,
+                      "end": 1982
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "toString",
+                      "start": 1983,
+                      "end": 1991
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 1979,
+                    "end": 1991
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "smallestUnit",
+                            "start": 1994,
+                            "end": 2006
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "minute",
+                            "raw": "\"minute\"",
+                            "start": 2008,
+                            "end": 2016
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 1994,
+                          "end": 2016
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 2018,
+                            "end": 2030
+                          },
+                          "value": {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 2018,
+                            "end": 2030
+                          },
+                          "method": false,
+                          "shorthand": true,
+                          "computed": false,
+                          "start": 2018,
+                          "end": 2030
+                        }
+                      ],
+                      "start": 1992,
+                      "end": 2032
+                    }
+                  ],
+                  "optional": false,
+                  "start": 1979,
+                  "end": 2033
+                },
+                {
+                  "type": "Literal",
+                  "value": "+275760-09-13T00:00+00:00[UTC]",
+                  "raw": "\"+275760-09-13T00:00+00:00[UTC]\"",
+                  "start": 2039,
+                  "end": 2071
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "smallestUnit minute with roundingMode ",
+                        "cooked": "smallestUnit minute with roundingMode "
+                      },
+                      "tail": false,
+                      "start": 2078,
+                      "end": 2116
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": " at the maximum",
+                        "cooked": " at the maximum"
+                      },
+                      "tail": true,
+                      "start": 2131,
+                      "end": 2146
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 2118,
+                      "end": 2130
+                    }
+                  ],
+                  "start": 2077,
+                  "end": 2147
+                }
+              ],
+              "optional": false,
+              "start": 1957,
+              "end": 2152
+            },
+            "start": 1957,
+            "end": 2153
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "const",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "ArrayPattern",
+                    "elements": [
+                      {
+                        "type": "Identifier",
+                        "name": "label",
+                        "start": 2169,
+                        "end": 2174
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "options",
+                        "start": 2176,
+                        "end": 2183
+                      }
+                    ],
+                    "start": 2168,
+                    "end": 2184
+                  },
+                  "init": null,
+                  "start": 2168,
+                  "end": 2184
+                }
+              ],
+              "start": 2162,
+              "end": 2184
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "noDecimalCases",
+              "start": 2188,
+              "end": 2202
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 2210,
+                        "end": 2216
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 2217,
+                        "end": 2226
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 2210,
+                      "end": 2226
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "min",
+                            "start": 2234,
+                            "end": 2237
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 2238,
+                            "end": 2246
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 2234,
+                          "end": 2246
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 2252,
+                                  "end": 2259
+                                },
+                                "start": 2249,
+                                "end": 2259
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 2261,
+                                  "end": 2273
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 2261,
+                                  "end": 2273
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 2261,
+                                "end": 2273
+                              }
+                            ],
+                            "start": 2247,
+                            "end": 2275
+                          }
+                        ],
+                        "optional": false,
+                        "start": 2234,
+                        "end": 2276
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "-271821-04-20T00:00:00+00:00[UTC]",
+                        "raw": "\"-271821-04-20T00:00:00+00:00[UTC]\"",
+                        "start": 2284,
+                        "end": 2319
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 2328,
+                            "end": 2328
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 2336,
+                            "end": 2355
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " at the minimum",
+                              "cooked": " at the minimum"
+                            },
+                            "tail": true,
+                            "start": 2370,
+                            "end": 2385
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 2330,
+                            "end": 2335
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 2357,
+                            "end": 2369
+                          }
+                        ],
+                        "start": 2327,
+                        "end": 2386
+                      }
+                    ],
+                    "optional": false,
+                    "start": 2210,
+                    "end": 2392
+                  },
+                  "start": 2210,
+                  "end": 2393
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 2398,
+                        "end": 2404
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 2405,
+                        "end": 2414
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 2398,
+                      "end": 2414
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "max",
+                            "start": 2422,
+                            "end": 2425
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 2426,
+                            "end": 2434
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 2422,
+                          "end": 2434
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 2440,
+                                  "end": 2447
+                                },
+                                "start": 2437,
+                                "end": 2447
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 2449,
+                                  "end": 2461
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 2449,
+                                  "end": 2461
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 2449,
+                                "end": 2461
+                              }
+                            ],
+                            "start": 2435,
+                            "end": 2463
+                          }
+                        ],
+                        "optional": false,
+                        "start": 2422,
+                        "end": 2464
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "+275760-09-13T00:00:00+00:00[UTC]",
+                        "raw": "\"+275760-09-13T00:00:00+00:00[UTC]\"",
+                        "start": 2472,
+                        "end": 2507
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 2516,
+                            "end": 2516
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 2524,
+                            "end": 2543
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " at the maximum",
+                              "cooked": " at the maximum"
+                            },
+                            "tail": true,
+                            "start": 2558,
+                            "end": 2573
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 2518,
+                            "end": 2523
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 2545,
+                            "end": 2557
+                          }
+                        ],
+                        "start": 2515,
+                        "end": 2574
+                      }
+                    ],
+                    "optional": false,
+                    "start": 2398,
+                    "end": 2580
+                  },
+                  "start": 2398,
+                  "end": 2581
+                }
+              ],
+              "start": 2204,
+              "end": 2585
+            },
+            "start": 2157,
+            "end": 2585
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "const",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "ArrayPattern",
+                    "elements": [
+                      {
+                        "type": "Identifier",
+                        "name": "label",
+                        "start": 2601,
+                        "end": 2606
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "options",
+                        "start": 2608,
+                        "end": 2615
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "precision",
+                        "start": 2617,
+                        "end": 2626
+                      }
+                    ],
+                    "start": 2600,
+                    "end": 2627
+                  },
+                  "init": null,
+                  "start": 2600,
+                  "end": 2627
+                }
+              ],
+              "start": 2594,
+              "end": 2627
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "decimalCases",
+              "start": 2631,
+              "end": 2643
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 2651,
+                        "end": 2657
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 2658,
+                        "end": 2667
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 2651,
+                      "end": 2667
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "min",
+                            "start": 2675,
+                            "end": 2678
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 2679,
+                            "end": 2687
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 2675,
+                          "end": 2687
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 2693,
+                                  "end": 2700
+                                },
+                                "start": 2690,
+                                "end": 2700
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 2702,
+                                  "end": 2714
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 2702,
+                                  "end": 2714
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 2702,
+                                "end": 2714
+                              }
+                            ],
+                            "start": 2688,
+                            "end": 2716
+                          }
+                        ],
+                        "optional": false,
+                        "start": 2675,
+                        "end": 2717
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "-271821-04-20T00:00:00.",
+                              "cooked": "-271821-04-20T00:00:00."
+                            },
+                            "tail": false,
+                            "start": 2726,
+                            "end": 2749
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "+00:00[UTC]",
+                              "cooked": "+00:00[UTC]"
+                            },
+                            "tail": true,
+                            "start": 2773,
+                            "end": 2784
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "CallExpression",
+                            "callee": {
+                              "type": "MemberExpression",
+                              "object": {
+                                "type": "Literal",
+                                "value": "0",
+                                "raw": "\"0\"",
+                                "start": 2751,
+                                "end": 2754
+                              },
+                              "property": {
+                                "type": "Identifier",
+                                "name": "repeat",
+                                "start": 2755,
+                                "end": 2761
+                              },
+                              "optional": false,
+                              "computed": false,
+                              "start": 2751,
+                              "end": 2761
+                            },
+                            "arguments": [
+                              {
+                                "type": "Identifier",
+                                "name": "precision",
+                                "start": 2762,
+                                "end": 2771
+                              }
+                            ],
+                            "optional": false,
+                            "start": 2751,
+                            "end": 2772
+                          }
+                        ],
+                        "start": 2725,
+                        "end": 2785
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 2794,
+                            "end": 2794
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 2802,
+                            "end": 2821
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " at the minimum",
+                              "cooked": " at the minimum"
+                            },
+                            "tail": true,
+                            "start": 2836,
+                            "end": 2851
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 2796,
+                            "end": 2801
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 2823,
+                            "end": 2835
+                          }
+                        ],
+                        "start": 2793,
+                        "end": 2852
+                      }
+                    ],
+                    "optional": false,
+                    "start": 2651,
+                    "end": 2858
+                  },
+                  "start": 2651,
+                  "end": 2859
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 2864,
+                        "end": 2870
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 2871,
+                        "end": 2880
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 2864,
+                      "end": 2880
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "max",
+                            "start": 2888,
+                            "end": 2891
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 2892,
+                            "end": 2900
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 2888,
+                          "end": 2900
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 2906,
+                                  "end": 2913
+                                },
+                                "start": 2903,
+                                "end": 2913
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 2915,
+                                  "end": 2927
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 2915,
+                                  "end": 2927
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 2915,
+                                "end": 2927
+                              }
+                            ],
+                            "start": 2901,
+                            "end": 2929
+                          }
+                        ],
+                        "optional": false,
+                        "start": 2888,
+                        "end": 2930
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "+275760-09-13T00:00:00.",
+                              "cooked": "+275760-09-13T00:00:00."
+                            },
+                            "tail": false,
+                            "start": 2939,
+                            "end": 2962
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "+00:00[UTC]",
+                              "cooked": "+00:00[UTC]"
+                            },
+                            "tail": true,
+                            "start": 2986,
+                            "end": 2997
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "CallExpression",
+                            "callee": {
+                              "type": "MemberExpression",
+                              "object": {
+                                "type": "Literal",
+                                "value": "0",
+                                "raw": "\"0\"",
+                                "start": 2964,
+                                "end": 2967
+                              },
+                              "property": {
+                                "type": "Identifier",
+                                "name": "repeat",
+                                "start": 2968,
+                                "end": 2974
+                              },
+                              "optional": false,
+                              "computed": false,
+                              "start": 2964,
+                              "end": 2974
+                            },
+                            "arguments": [
+                              {
+                                "type": "Identifier",
+                                "name": "precision",
+                                "start": 2975,
+                                "end": 2984
+                              }
+                            ],
+                            "optional": false,
+                            "start": 2964,
+                            "end": 2985
+                          }
+                        ],
+                        "start": 2938,
+                        "end": 2998
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 3007,
+                            "end": 3007
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 3015,
+                            "end": 3034
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " at the maximum",
+                              "cooked": " at the maximum"
+                            },
+                            "tail": true,
+                            "start": 3049,
+                            "end": 3064
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 3009,
+                            "end": 3014
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 3036,
+                            "end": 3048
+                          }
+                        ],
+                        "start": 3006,
+                        "end": 3065
+                      }
+                    ],
+                    "optional": false,
+                    "start": 2864,
+                    "end": 3071
+                  },
+                  "start": 2864,
+                  "end": 3072
+                }
+              ],
+              "start": 2645,
+              "end": 3076
+            },
+            "start": 2589,
+            "end": 3076
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "const",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "ArrayPattern",
+                    "elements": [
+                      {
+                        "type": "Identifier",
+                        "name": "label",
+                        "start": 3092,
+                        "end": 3097
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "options",
+                        "start": 3099,
+                        "end": 3106
+                      }
+                    ],
+                    "start": 3091,
+                    "end": 3107
+                  },
+                  "init": null,
+                  "start": 3091,
+                  "end": 3107
+                }
+              ],
+              "start": 3085,
+              "end": 3107
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "noRoundingCases",
+              "start": 3111,
+              "end": 3126
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 3134,
+                        "end": 3140
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 3141,
+                        "end": 3150
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 3134,
+                      "end": 3150
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "min",
+                            "start": 3158,
+                            "end": 3161
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 3162,
+                            "end": 3170
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 3158,
+                          "end": 3170
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 3176,
+                                  "end": 3183
+                                },
+                                "start": 3173,
+                                "end": 3183
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 3185,
+                                  "end": 3197
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 3185,
+                                  "end": 3197
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 3185,
+                                "end": 3197
+                              }
+                            ],
+                            "start": 3171,
+                            "end": 3199
+                          }
+                        ],
+                        "optional": false,
+                        "start": 3158,
+                        "end": 3200
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "-271821-04-20T00:00:00.000000000+00:00[UTC]",
+                        "raw": "\"-271821-04-20T00:00:00.000000000+00:00[UTC]\"",
+                        "start": 3208,
+                        "end": 3253
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 3262,
+                            "end": 3262
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 3270,
+                            "end": 3289
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " at the minimum",
+                              "cooked": " at the minimum"
+                            },
+                            "tail": true,
+                            "start": 3304,
+                            "end": 3319
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 3264,
+                            "end": 3269
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 3291,
+                            "end": 3303
+                          }
+                        ],
+                        "start": 3261,
+                        "end": 3320
+                      }
+                    ],
+                    "optional": false,
+                    "start": 3134,
+                    "end": 3326
+                  },
+                  "start": 3134,
+                  "end": 3327
+                },
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 3332,
+                        "end": 3338
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 3339,
+                        "end": 3348
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 3332,
+                      "end": 3348
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "max",
+                            "start": 3356,
+                            "end": 3359
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 3360,
+                            "end": 3368
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 3356,
+                          "end": 3368
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 3374,
+                                  "end": 3381
+                                },
+                                "start": 3371,
+                                "end": 3381
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 3383,
+                                  "end": 3395
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 3383,
+                                  "end": 3395
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 3383,
+                                "end": 3395
+                              }
+                            ],
+                            "start": 3369,
+                            "end": 3397
+                          }
+                        ],
+                        "optional": false,
+                        "start": 3356,
+                        "end": 3398
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "+275760-09-13T00:00:00.000000000+00:00[UTC]",
+                        "raw": "\"+275760-09-13T00:00:00.000000000+00:00[UTC]\"",
+                        "start": 3406,
+                        "end": 3451
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 3460,
+                            "end": 3460
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 3468,
+                            "end": 3487
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " at the maximum",
+                              "cooked": " at the maximum"
+                            },
+                            "tail": true,
+                            "start": 3502,
+                            "end": 3517
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 3462,
+                            "end": 3467
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 3489,
+                            "end": 3501
+                          }
+                        ],
+                        "start": 3459,
+                        "end": 3518
+                      }
+                    ],
+                    "optional": false,
+                    "start": 3332,
+                    "end": 3524
+                  },
+                  "start": 3332,
+                  "end": 3525
+                }
+              ],
+              "start": 3128,
+              "end": 3529
+            },
+            "start": 3080,
+            "end": 3529
+          }
+        ],
+        "start": 1754,
+        "end": 3531
+      },
+      "start": 1709,
+      "end": 3531
+    },
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "roundingMode",
+              "start": 3544,
+              "end": 3556
+            },
+            "init": null,
+            "start": 3544,
+            "end": 3556
+          }
+        ],
+        "start": 3538,
+        "end": 3556
+      },
+      "right": {
+        "type": "Identifier",
+        "name": "towardMaxRoundingModes",
+        "start": 3560,
+        "end": 3582
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 3588,
+                  "end": 3594
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 3595,
+                  "end": 3604
+                },
+                "optional": false,
+                "computed": false,
+                "start": 3588,
+                "end": 3604
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "justBeforeMax",
+                      "start": 3610,
+                      "end": 3623
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "toString",
+                      "start": 3624,
+                      "end": 3632
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 3610,
+                    "end": 3632
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "smallestUnit",
+                            "start": 3635,
+                            "end": 3647
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "minute",
+                            "raw": "\"minute\"",
+                            "start": 3649,
+                            "end": 3657
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 3635,
+                          "end": 3657
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 3659,
+                            "end": 3671
+                          },
+                          "value": {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 3659,
+                            "end": 3671
+                          },
+                          "method": false,
+                          "shorthand": true,
+                          "computed": false,
+                          "start": 3659,
+                          "end": 3671
+                        }
+                      ],
+                      "start": 3633,
+                      "end": 3673
+                    }
+                  ],
+                  "optional": false,
+                  "start": 3610,
+                  "end": 3674
+                },
+                {
+                  "type": "Literal",
+                  "value": "+275760-09-13T00:00+00:00[UTC]",
+                  "raw": "\"+275760-09-13T00:00+00:00[UTC]\"",
+                  "start": 3680,
+                  "end": 3712
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "smallestUnit minute with roundingMode ",
+                        "cooked": "smallestUnit minute with roundingMode "
+                      },
+                      "tail": false,
+                      "start": 3719,
+                      "end": 3757
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": " near the maximum",
+                        "cooked": " near the maximum"
+                      },
+                      "tail": true,
+                      "start": 3772,
+                      "end": 3789
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 3759,
+                      "end": 3771
+                    }
+                  ],
+                  "start": 3718,
+                  "end": 3790
+                }
+              ],
+              "optional": false,
+              "start": 3588,
+              "end": 3794
+            },
+            "start": 3588,
+            "end": 3795
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "const",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "ArrayPattern",
+                    "elements": [
+                      {
+                        "type": "Identifier",
+                        "name": "label",
+                        "start": 3811,
+                        "end": 3816
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "options",
+                        "start": 3818,
+                        "end": 3825
+                      }
+                    ],
+                    "start": 3810,
+                    "end": 3826
+                  },
+                  "init": null,
+                  "start": 3810,
+                  "end": 3826
+                }
+              ],
+              "start": 3804,
+              "end": 3826
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "noDecimalCases",
+              "start": 3830,
+              "end": 3844
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 3852,
+                        "end": 3858
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 3859,
+                        "end": 3868
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 3852,
+                      "end": 3868
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "justBeforeMax",
+                            "start": 3876,
+                            "end": 3889
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 3890,
+                            "end": 3898
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 3876,
+                          "end": 3898
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 3904,
+                                  "end": 3911
+                                },
+                                "start": 3901,
+                                "end": 3911
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 3913,
+                                  "end": 3925
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 3913,
+                                  "end": 3925
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 3913,
+                                "end": 3925
+                              }
+                            ],
+                            "start": 3899,
+                            "end": 3927
+                          }
+                        ],
+                        "optional": false,
+                        "start": 3876,
+                        "end": 3928
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "+275760-09-13T00:00:00+00:00[UTC]",
+                        "raw": "\"+275760-09-13T00:00:00+00:00[UTC]\"",
+                        "start": 3936,
+                        "end": 3971
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 3980,
+                            "end": 3980
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 3988,
+                            "end": 4007
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " near the maximum",
+                              "cooked": " near the maximum"
+                            },
+                            "tail": true,
+                            "start": 4022,
+                            "end": 4039
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 3982,
+                            "end": 3987
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 4009,
+                            "end": 4021
+                          }
+                        ],
+                        "start": 3979,
+                        "end": 4040
+                      }
+                    ],
+                    "optional": false,
+                    "start": 3852,
+                    "end": 4046
+                  },
+                  "start": 3852,
+                  "end": 4046
+                }
+              ],
+              "start": 3846,
+              "end": 4050
+            },
+            "start": 3799,
+            "end": 4050
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "const",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "ArrayPattern",
+                    "elements": [
+                      {
+                        "type": "Identifier",
+                        "name": "label",
+                        "start": 4066,
+                        "end": 4071
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "options",
+                        "start": 4073,
+                        "end": 4080
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "precision",
+                        "start": 4082,
+                        "end": 4091
+                      }
+                    ],
+                    "start": 4065,
+                    "end": 4092
+                  },
+                  "init": null,
+                  "start": 4065,
+                  "end": 4092
+                }
+              ],
+              "start": 4059,
+              "end": 4092
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "decimalCases",
+              "start": 4096,
+              "end": 4108
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 4116,
+                        "end": 4122
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 4123,
+                        "end": 4132
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 4116,
+                      "end": 4132
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "justBeforeMax",
+                            "start": 4140,
+                            "end": 4153
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 4154,
+                            "end": 4162
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 4140,
+                          "end": 4162
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 4168,
+                                  "end": 4175
+                                },
+                                "start": 4165,
+                                "end": 4175
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 4177,
+                                  "end": 4189
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 4177,
+                                  "end": 4189
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 4177,
+                                "end": 4189
+                              }
+                            ],
+                            "start": 4163,
+                            "end": 4191
+                          }
+                        ],
+                        "optional": false,
+                        "start": 4140,
+                        "end": 4192
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "+275760-09-13T00:00:00.",
+                              "cooked": "+275760-09-13T00:00:00."
+                            },
+                            "tail": false,
+                            "start": 4201,
+                            "end": 4224
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "+00:00[UTC]",
+                              "cooked": "+00:00[UTC]"
+                            },
+                            "tail": true,
+                            "start": 4248,
+                            "end": 4259
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "CallExpression",
+                            "callee": {
+                              "type": "MemberExpression",
+                              "object": {
+                                "type": "Literal",
+                                "value": "0",
+                                "raw": "\"0\"",
+                                "start": 4226,
+                                "end": 4229
+                              },
+                              "property": {
+                                "type": "Identifier",
+                                "name": "repeat",
+                                "start": 4230,
+                                "end": 4236
+                              },
+                              "optional": false,
+                              "computed": false,
+                              "start": 4226,
+                              "end": 4236
+                            },
+                            "arguments": [
+                              {
+                                "type": "Identifier",
+                                "name": "precision",
+                                "start": 4237,
+                                "end": 4246
+                              }
+                            ],
+                            "optional": false,
+                            "start": 4226,
+                            "end": 4247
+                          }
+                        ],
+                        "start": 4200,
+                        "end": 4260
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 4269,
+                            "end": 4269
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 4277,
+                            "end": 4296
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " near the maximum",
+                              "cooked": " near the maximum"
+                            },
+                            "tail": true,
+                            "start": 4311,
+                            "end": 4328
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 4271,
+                            "end": 4276
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 4298,
+                            "end": 4310
+                          }
+                        ],
+                        "start": 4268,
+                        "end": 4329
+                      }
+                    ],
+                    "optional": false,
+                    "start": 4116,
+                    "end": 4335
+                  },
+                  "start": 4116,
+                  "end": 4336
+                }
+              ],
+              "start": 4110,
+              "end": 4340
+            },
+            "start": 4054,
+            "end": 4340
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "const",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "ArrayPattern",
+                    "elements": [
+                      {
+                        "type": "Identifier",
+                        "name": "label",
+                        "start": 4356,
+                        "end": 4361
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "options",
+                        "start": 4363,
+                        "end": 4370
+                      }
+                    ],
+                    "start": 4355,
+                    "end": 4371
+                  },
+                  "init": null,
+                  "start": 4355,
+                  "end": 4371
+                }
+              ],
+              "start": 4349,
+              "end": 4371
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "noRoundingCases",
+              "start": 4375,
+              "end": 4390
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 4398,
+                        "end": 4404
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 4405,
+                        "end": 4414
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 4398,
+                      "end": 4414
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "justBeforeMax",
+                            "start": 4422,
+                            "end": 4435
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 4436,
+                            "end": 4444
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 4422,
+                          "end": 4444
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 4450,
+                                  "end": 4457
+                                },
+                                "start": 4447,
+                                "end": 4457
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 4459,
+                                  "end": 4471
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 4459,
+                                  "end": 4471
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 4459,
+                                "end": 4471
+                              }
+                            ],
+                            "start": 4445,
+                            "end": 4473
+                          }
+                        ],
+                        "optional": false,
+                        "start": 4422,
+                        "end": 4474
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "+275760-09-12T23:59:59.999999999+00:00[UTC]",
+                        "raw": "\"+275760-09-12T23:59:59.999999999+00:00[UTC]\"",
+                        "start": 4482,
+                        "end": 4527
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 4536,
+                            "end": 4536
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 4544,
+                            "end": 4563
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " near the maximum",
+                              "cooked": " near the maximum"
+                            },
+                            "tail": true,
+                            "start": 4578,
+                            "end": 4595
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 4538,
+                            "end": 4543
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 4565,
+                            "end": 4577
+                          }
+                        ],
+                        "start": 4535,
+                        "end": 4596
+                      }
+                    ],
+                    "optional": false,
+                    "start": 4398,
+                    "end": 4602
+                  },
+                  "start": 4398,
+                  "end": 4603
+                }
+              ],
+              "start": 4392,
+              "end": 4607
+            },
+            "start": 4344,
+            "end": 4607
+          }
+        ],
+        "start": 3584,
+        "end": 4609
+      },
+      "start": 3533,
+      "end": 4609
+    },
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "roundingMode",
+              "start": 4622,
+              "end": 4634
+            },
+            "init": null,
+            "start": 4622,
+            "end": 4634
+          }
+        ],
+        "start": 4616,
+        "end": 4634
+      },
+      "right": {
+        "type": "Identifier",
+        "name": "towardMinRoundingModes",
+        "start": 4638,
+        "end": 4660
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 4666,
+                  "end": 4672
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 4673,
+                  "end": 4682
+                },
+                "optional": false,
+                "computed": false,
+                "start": 4666,
+                "end": 4682
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "justAfterMin",
+                      "start": 4688,
+                      "end": 4700
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "toString",
+                      "start": 4701,
+                      "end": 4709
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 4688,
+                    "end": 4709
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "smallestUnit",
+                            "start": 4712,
+                            "end": 4724
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "minute",
+                            "raw": "\"minute\"",
+                            "start": 4726,
+                            "end": 4734
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 4712,
+                          "end": 4734
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 4736,
+                            "end": 4748
+                          },
+                          "value": {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 4736,
+                            "end": 4748
+                          },
+                          "method": false,
+                          "shorthand": true,
+                          "computed": false,
+                          "start": 4736,
+                          "end": 4748
+                        }
+                      ],
+                      "start": 4710,
+                      "end": 4750
+                    }
+                  ],
+                  "optional": false,
+                  "start": 4688,
+                  "end": 4751
+                },
+                {
+                  "type": "Literal",
+                  "value": "-271821-04-20T00:00+00:00[UTC]",
+                  "raw": "\"-271821-04-20T00:00+00:00[UTC]\"",
+                  "start": 4757,
+                  "end": 4789
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "smallestUnit minute with roundingMode ",
+                        "cooked": "smallestUnit minute with roundingMode "
+                      },
+                      "tail": false,
+                      "start": 4796,
+                      "end": 4834
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": " near the minimum",
+                        "cooked": " near the minimum"
+                      },
+                      "tail": true,
+                      "start": 4849,
+                      "end": 4866
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 4836,
+                      "end": 4848
+                    }
+                  ],
+                  "start": 4795,
+                  "end": 4867
+                }
+              ],
+              "optional": false,
+              "start": 4666,
+              "end": 4871
+            },
+            "start": 4666,
+            "end": 4872
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "const",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "ArrayPattern",
+                    "elements": [
+                      {
+                        "type": "Identifier",
+                        "name": "label",
+                        "start": 4888,
+                        "end": 4893
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "options",
+                        "start": 4895,
+                        "end": 4902
+                      }
+                    ],
+                    "start": 4887,
+                    "end": 4903
+                  },
+                  "init": null,
+                  "start": 4887,
+                  "end": 4903
+                }
+              ],
+              "start": 4881,
+              "end": 4903
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "noDecimalCases",
+              "start": 4907,
+              "end": 4921
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 4929,
+                        "end": 4935
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 4936,
+                        "end": 4945
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 4929,
+                      "end": 4945
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "justAfterMin",
+                            "start": 4953,
+                            "end": 4965
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 4966,
+                            "end": 4974
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 4953,
+                          "end": 4974
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 4980,
+                                  "end": 4987
+                                },
+                                "start": 4977,
+                                "end": 4987
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 4989,
+                                  "end": 5001
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 4989,
+                                  "end": 5001
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 4989,
+                                "end": 5001
+                              }
+                            ],
+                            "start": 4975,
+                            "end": 5003
+                          }
+                        ],
+                        "optional": false,
+                        "start": 4953,
+                        "end": 5004
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "-271821-04-20T00:00:00+00:00[UTC]",
+                        "raw": "\"-271821-04-20T00:00:00+00:00[UTC]\"",
+                        "start": 5012,
+                        "end": 5047
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 5056,
+                            "end": 5056
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 5064,
+                            "end": 5083
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " near the maximum",
+                              "cooked": " near the maximum"
+                            },
+                            "tail": true,
+                            "start": 5098,
+                            "end": 5115
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 5058,
+                            "end": 5063
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 5085,
+                            "end": 5097
+                          }
+                        ],
+                        "start": 5055,
+                        "end": 5116
+                      }
+                    ],
+                    "optional": false,
+                    "start": 4929,
+                    "end": 5122
+                  },
+                  "start": 4929,
+                  "end": 5122
+                }
+              ],
+              "start": 4923,
+              "end": 5126
+            },
+            "start": 4876,
+            "end": 5126
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "const",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "ArrayPattern",
+                    "elements": [
+                      {
+                        "type": "Identifier",
+                        "name": "label",
+                        "start": 5142,
+                        "end": 5147
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "options",
+                        "start": 5149,
+                        "end": 5156
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "precision",
+                        "start": 5158,
+                        "end": 5167
+                      }
+                    ],
+                    "start": 5141,
+                    "end": 5168
+                  },
+                  "init": null,
+                  "start": 5141,
+                  "end": 5168
+                }
+              ],
+              "start": 5135,
+              "end": 5168
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "decimalCases",
+              "start": 5172,
+              "end": 5184
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 5192,
+                        "end": 5198
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 5199,
+                        "end": 5208
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 5192,
+                      "end": 5208
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "justAfterMin",
+                            "start": 5216,
+                            "end": 5228
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 5229,
+                            "end": 5237
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 5216,
+                          "end": 5237
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 5243,
+                                  "end": 5250
+                                },
+                                "start": 5240,
+                                "end": 5250
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 5252,
+                                  "end": 5264
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 5252,
+                                  "end": 5264
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 5252,
+                                "end": 5264
+                              }
+                            ],
+                            "start": 5238,
+                            "end": 5266
+                          }
+                        ],
+                        "optional": false,
+                        "start": 5216,
+                        "end": 5267
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "-271821-04-20T00:00:00.",
+                              "cooked": "-271821-04-20T00:00:00."
+                            },
+                            "tail": false,
+                            "start": 5276,
+                            "end": 5299
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "+00:00[UTC]",
+                              "cooked": "+00:00[UTC]"
+                            },
+                            "tail": true,
+                            "start": 5323,
+                            "end": 5334
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "CallExpression",
+                            "callee": {
+                              "type": "MemberExpression",
+                              "object": {
+                                "type": "Literal",
+                                "value": "0",
+                                "raw": "\"0\"",
+                                "start": 5301,
+                                "end": 5304
+                              },
+                              "property": {
+                                "type": "Identifier",
+                                "name": "repeat",
+                                "start": 5305,
+                                "end": 5311
+                              },
+                              "optional": false,
+                              "computed": false,
+                              "start": 5301,
+                              "end": 5311
+                            },
+                            "arguments": [
+                              {
+                                "type": "Identifier",
+                                "name": "precision",
+                                "start": 5312,
+                                "end": 5321
+                              }
+                            ],
+                            "optional": false,
+                            "start": 5301,
+                            "end": 5322
+                          }
+                        ],
+                        "start": 5275,
+                        "end": 5335
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 5344,
+                            "end": 5344
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 5352,
+                            "end": 5371
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " near the minimum",
+                              "cooked": " near the minimum"
+                            },
+                            "tail": true,
+                            "start": 5386,
+                            "end": 5403
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 5346,
+                            "end": 5351
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 5373,
+                            "end": 5385
+                          }
+                        ],
+                        "start": 5343,
+                        "end": 5404
+                      }
+                    ],
+                    "optional": false,
+                    "start": 5192,
+                    "end": 5410
+                  },
+                  "start": 5192,
+                  "end": 5411
+                }
+              ],
+              "start": 5186,
+              "end": 5415
+            },
+            "start": 5130,
+            "end": 5415
+          },
+          {
+            "type": "ForOfStatement",
+            "await": false,
+            "left": {
+              "type": "VariableDeclaration",
+              "kind": "const",
+              "declarations": [
+                {
+                  "type": "VariableDeclarator",
+                  "id": {
+                    "type": "ArrayPattern",
+                    "elements": [
+                      {
+                        "type": "Identifier",
+                        "name": "label",
+                        "start": 5431,
+                        "end": 5436
+                      },
+                      {
+                        "type": "Identifier",
+                        "name": "options",
+                        "start": 5438,
+                        "end": 5445
+                      }
+                    ],
+                    "start": 5430,
+                    "end": 5446
+                  },
+                  "init": null,
+                  "start": 5430,
+                  "end": 5446
+                }
+              ],
+              "start": 5424,
+              "end": 5446
+            },
+            "right": {
+              "type": "Identifier",
+              "name": "noRoundingCases",
+              "start": 5450,
+              "end": 5465
+            },
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "ExpressionStatement",
+                  "expression": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "Identifier",
+                        "name": "assert",
+                        "start": 5473,
+                        "end": 5479
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "sameValue",
+                        "start": 5480,
+                        "end": 5489
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 5473,
+                      "end": 5489
+                    },
+                    "arguments": [
+                      {
+                        "type": "CallExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "justAfterMin",
+                            "start": 5497,
+                            "end": 5509
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "toString",
+                            "start": 5510,
+                            "end": 5518
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 5497,
+                          "end": 5518
+                        },
+                        "arguments": [
+                          {
+                            "type": "ObjectExpression",
+                            "properties": [
+                              {
+                                "type": "SpreadElement",
+                                "argument": {
+                                  "type": "Identifier",
+                                  "name": "options",
+                                  "start": 5524,
+                                  "end": 5531
+                                },
+                                "start": 5521,
+                                "end": 5531
+                              },
+                              {
+                                "type": "Property",
+                                "kind": "init",
+                                "key": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 5533,
+                                  "end": 5545
+                                },
+                                "value": {
+                                  "type": "Identifier",
+                                  "name": "roundingMode",
+                                  "start": 5533,
+                                  "end": 5545
+                                },
+                                "method": false,
+                                "shorthand": true,
+                                "computed": false,
+                                "start": 5533,
+                                "end": 5545
+                              }
+                            ],
+                            "start": 5519,
+                            "end": 5547
+                          }
+                        ],
+                        "optional": false,
+                        "start": 5497,
+                        "end": 5548
+                      },
+                      {
+                        "type": "Literal",
+                        "value": "-271821-04-20T00:00:00.000000001+00:00[UTC]",
+                        "raw": "\"-271821-04-20T00:00:00.000000001+00:00[UTC]\"",
+                        "start": 5556,
+                        "end": 5601
+                      },
+                      {
+                        "type": "TemplateLiteral",
+                        "quasis": [
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": "",
+                              "cooked": ""
+                            },
+                            "tail": false,
+                            "start": 5610,
+                            "end": 5610
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " with roundingMode ",
+                              "cooked": " with roundingMode "
+                            },
+                            "tail": false,
+                            "start": 5618,
+                            "end": 5637
+                          },
+                          {
+                            "type": "TemplateElement",
+                            "value": {
+                              "raw": " near the maximum",
+                              "cooked": " near the maximum"
+                            },
+                            "tail": true,
+                            "start": 5652,
+                            "end": 5669
+                          }
+                        ],
+                        "expressions": [
+                          {
+                            "type": "Identifier",
+                            "name": "label",
+                            "start": 5612,
+                            "end": 5617
+                          },
+                          {
+                            "type": "Identifier",
+                            "name": "roundingMode",
+                            "start": 5639,
+                            "end": 5651
+                          }
+                        ],
+                        "start": 5609,
+                        "end": 5670
+                      }
+                    ],
+                    "optional": false,
+                    "start": 5473,
+                    "end": 5676
+                  },
+                  "start": 5473,
+                  "end": 5677
+                }
+              ],
+              "start": 5467,
+              "end": 5681
+            },
+            "start": 5419,
+            "end": 5681
+          }
+        ],
+        "start": 4662,
+        "end": 5683
+      },
+      "start": 4611,
+      "end": 5683
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 5685,
+            "end": 5691
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 5692,
+            "end": 5701
+          },
+          "optional": false,
+          "computed": false,
+          "start": 5685,
+          "end": 5701
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 5709,
+                    "end": 5717
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "ZonedDateTime",
+                    "start": 5718,
+                    "end": 5731
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 5709,
+                  "end": 5731
+                },
+                "arguments": [
+                  {
+                    "type": "Literal",
+                    "value": null,
+                    "raw": "8_639_999_999_999_999_999_999n",
+                    "bigint": "8639999999999999999999",
+                    "start": 5732,
+                    "end": 5762
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "+23:59",
+                    "raw": "\"+23:59\"",
+                    "start": 5764,
+                    "end": 5772
+                  }
+                ],
+                "start": 5705,
+                "end": 5773
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "toString",
+                "start": 5774,
+                "end": 5782
+              },
+              "optional": false,
+              "computed": false,
+              "start": 5705,
+              "end": 5782
+            },
+            "arguments": [
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 5789,
+                      "end": 5801
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "minute",
+                      "raw": "\"minute\"",
+                      "start": 5803,
+                      "end": 5811
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 5789,
+                    "end": 5811
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 5817,
+                      "end": 5829
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "ceil",
+                      "raw": "\"ceil\"",
+                      "start": 5831,
+                      "end": 5837
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 5817,
+                    "end": 5837
+                  }
+                ],
+                "start": 5783,
+                "end": 5841
+              }
+            ],
+            "optional": false,
+            "start": 5705,
+            "end": 5842
+          },
+          {
+            "type": "Literal",
+            "value": "+275760-09-13T23:59+23:59[+23:59]",
+            "raw": "\"+275760-09-13T23:59+23:59[+23:59]\"",
+            "start": 5846,
+            "end": 5881
+          },
+          {
+            "type": "Literal",
+            "value": "rounding up near the maximum in a positive offset time zone",
+            "raw": "\"rounding up near the maximum in a positive offset time zone\"",
+            "start": 5885,
+            "end": 5946
+          }
+        ],
+        "optional": false,
+        "start": 5685,
+        "end": 5948
+      },
+      "start": 5685,
+      "end": 5949
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 5950,
+            "end": 5956
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "sameValue",
+            "start": 5957,
+            "end": 5966
+          },
+          "optional": false,
+          "computed": false,
+          "start": 5950,
+          "end": 5966
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 5974,
+                    "end": 5982
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "ZonedDateTime",
+                    "start": 5983,
+                    "end": 5996
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 5974,
+                  "end": 5996
+                },
+                "arguments": [
+                  {
+                    "type": "UnaryExpression",
+                    "operator": "-",
+                    "argument": {
+                      "type": "Literal",
+                      "value": null,
+                      "raw": "8_639_999_999_999_999_999_999n",
+                      "bigint": "8639999999999999999999",
+                      "start": 5998,
+                      "end": 6028
+                    },
+                    "prefix": true,
+                    "start": 5997,
+                    "end": 6028
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "-23:59",
+                    "raw": "\"-23:59\"",
+                    "start": 6030,
+                    "end": 6038
+                  }
+                ],
+                "start": 5970,
+                "end": 6039
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "toString",
+                "start": 6040,
+                "end": 6048
+              },
+              "optional": false,
+              "computed": false,
+              "start": 5970,
+              "end": 6048
+            },
+            "arguments": [
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 6055,
+                      "end": 6067
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "minute",
+                      "raw": "\"minute\"",
+                      "start": 6069,
+                      "end": 6077
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 6055,
+                    "end": 6077
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 6083,
+                      "end": 6095
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "floor",
+                      "raw": "\"floor\"",
+                      "start": 6097,
+                      "end": 6104
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 6083,
+                    "end": 6104
+                  }
+                ],
+                "start": 6049,
+                "end": 6108
+              }
+            ],
+            "optional": false,
+            "start": 5970,
+            "end": 6109
+          },
+          {
+            "type": "Literal",
+            "value": "-271821-04-19T00:01-23:59[-23:59]",
+            "raw": "\"-271821-04-19T00:01-23:59[-23:59]\"",
+            "start": 6113,
+            "end": 6148
+          },
+          {
+            "type": "Literal",
+            "value": "rounding down near the minimum in a negative offset time zone",
+            "raw": "\"rounding down near the minimum in a negative offset time zone\"",
+            "start": 6152,
+            "end": 6215
+          }
+        ],
+        "optional": false,
+        "start": 5950,
+        "end": 6217
+      },
+      "start": 5950,
+      "end": 6218
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 6219
+}

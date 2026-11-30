@@ -1,0 +1,1029 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "max",
+            "start": 278,
+            "end": 281
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 288,
+                "end": 296
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "ZonedDateTime",
+                "start": 297,
+                "end": 310
+              },
+              "optional": false,
+              "computed": false,
+              "start": 288,
+              "end": 310
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": null,
+                "raw": "86400_0000_0000_000_000_000n",
+                "bigint": "8640000000000000000000",
+                "start": 311,
+                "end": 339
+              },
+              {
+                "type": "Literal",
+                "value": "+23:59",
+                "raw": "\"+23:59\"",
+                "start": 341,
+                "end": 349
+              }
+            ],
+            "start": 284,
+            "end": 350
+          },
+          "start": 278,
+          "end": 350
+        }
+      ],
+      "start": 272,
+      "end": 351
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "min",
+            "start": 358,
+            "end": 361
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 368,
+                "end": 376
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "ZonedDateTime",
+                "start": 377,
+                "end": 390
+              },
+              "optional": false,
+              "computed": false,
+              "start": 368,
+              "end": 390
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": null,
+                  "raw": "86400_0000_0000_000_000_000n",
+                  "bigint": "8640000000000000000000",
+                  "start": 392,
+                  "end": 420
+                },
+                "prefix": true,
+                "start": 391,
+                "end": 420
+              },
+              {
+                "type": "Literal",
+                "value": "-23:59",
+                "raw": "\"-23:59\"",
+                "start": 422,
+                "end": 430
+              }
+            ],
+            "start": 364,
+            "end": 431
+          },
+          "start": 358,
+          "end": 431
+        }
+      ],
+      "start": 352,
+      "end": 432
+    },
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "ArrayPattern",
+              "elements": [
+                {
+                  "type": "Identifier",
+                  "name": "label",
+                  "start": 446,
+                  "end": 451
+                },
+                {
+                  "type": "Identifier",
+                  "name": "relativeTo",
+                  "start": 453,
+                  "end": 463
+                },
+                {
+                  "type": "Identifier",
+                  "name": "sign",
+                  "start": 465,
+                  "end": 469
+                }
+              ],
+              "start": 445,
+              "end": 470
+            },
+            "init": null,
+            "start": 445,
+            "end": 470
+          }
+        ],
+        "start": 439,
+        "end": 470
+      },
+      "right": {
+        "type": "ArrayExpression",
+        "elements": [
+          {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": "maximum",
+                "raw": "\"maximum\"",
+                "start": 479,
+                "end": 488
+              },
+              {
+                "type": "Identifier",
+                "name": "max",
+                "start": 490,
+                "end": 493
+              },
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": 1,
+                  "raw": "1",
+                  "start": 496,
+                  "end": 497
+                },
+                "prefix": true,
+                "start": 495,
+                "end": 497
+              }
+            ],
+            "start": 478,
+            "end": 498
+          },
+          {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": "minimum",
+                "raw": "\"minimum\"",
+                "start": 503,
+                "end": 512
+              },
+              {
+                "type": "Identifier",
+                "name": "min",
+                "start": 514,
+                "end": 517
+              },
+              {
+                "type": "Literal",
+                "value": 1,
+                "raw": "1",
+                "start": 519,
+                "end": 520
+              }
+            ],
+            "start": 502,
+            "end": 521
+          }
+        ],
+        "start": 474,
+        "end": 523
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "VariableDeclaration",
+            "kind": "const",
+            "declarations": [
+              {
+                "type": "VariableDeclarator",
+                "id": {
+                  "type": "Identifier",
+                  "name": "duration",
+                  "start": 535,
+                  "end": 543
+                },
+                "init": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Temporal",
+                      "start": 550,
+                      "end": 558
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "Duration",
+                      "start": 559,
+                      "end": 567
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 550,
+                    "end": 567
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 568,
+                      "end": 569
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 571,
+                      "end": 572
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 574,
+                      "end": 575
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 577,
+                      "end": 578
+                    },
+                    {
+                      "type": "Identifier",
+                      "name": "sign",
+                      "start": 580,
+                      "end": 584
+                    }
+                  ],
+                  "start": 546,
+                  "end": 585
+                },
+                "start": 535,
+                "end": 585
+              }
+            ],
+            "start": 529,
+            "end": 586
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 590,
+                  "end": 596
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 597,
+                  "end": 606
+                },
+                "optional": false,
+                "computed": false,
+                "start": 590,
+                "end": 606
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "duration",
+                      "start": 612,
+                      "end": 620
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "total",
+                      "start": 621,
+                      "end": 626
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 612,
+                    "end": 626
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "unit",
+                            "start": 629,
+                            "end": 633
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "hour",
+                            "raw": "\"hour\"",
+                            "start": 635,
+                            "end": 641
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 629,
+                          "end": 641
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "relativeTo",
+                            "start": 643,
+                            "end": 653
+                          },
+                          "value": {
+                            "type": "Identifier",
+                            "name": "relativeTo",
+                            "start": 643,
+                            "end": 653
+                          },
+                          "method": false,
+                          "shorthand": true,
+                          "computed": false,
+                          "start": 643,
+                          "end": 653
+                        }
+                      ],
+                      "start": 627,
+                      "end": 655
+                    }
+                  ],
+                  "optional": false,
+                  "start": 612,
+                  "end": 656
+                },
+                {
+                  "type": "Identifier",
+                  "name": "sign",
+                  "start": 662,
+                  "end": 666
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "one hour in hours relative to the ",
+                        "cooked": "one hour in hours relative to the "
+                      },
+                      "tail": false,
+                      "start": 673,
+                      "end": 707
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "",
+                        "cooked": ""
+                      },
+                      "tail": true,
+                      "start": 715,
+                      "end": 715
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "label",
+                      "start": 709,
+                      "end": 714
+                    }
+                  ],
+                  "start": 672,
+                  "end": 716
+                }
+              ],
+              "optional": false,
+              "start": 590,
+              "end": 720
+            },
+            "start": 590,
+            "end": 721
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 724,
+                  "end": 730
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 731,
+                  "end": 740
+                },
+                "optional": false,
+                "computed": false,
+                "start": 724,
+                "end": 740
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "duration",
+                      "start": 746,
+                      "end": 754
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "total",
+                      "start": 755,
+                      "end": 760
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 746,
+                    "end": 760
+                  },
+                  "arguments": [
+                    {
+                      "type": "ObjectExpression",
+                      "properties": [
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "unit",
+                            "start": 763,
+                            "end": 767
+                          },
+                          "value": {
+                            "type": "Literal",
+                            "value": "day",
+                            "raw": "\"day\"",
+                            "start": 769,
+                            "end": 774
+                          },
+                          "method": false,
+                          "shorthand": false,
+                          "computed": false,
+                          "start": 763,
+                          "end": 774
+                        },
+                        {
+                          "type": "Property",
+                          "kind": "init",
+                          "key": {
+                            "type": "Identifier",
+                            "name": "relativeTo",
+                            "start": 776,
+                            "end": 786
+                          },
+                          "value": {
+                            "type": "Identifier",
+                            "name": "relativeTo",
+                            "start": 776,
+                            "end": 786
+                          },
+                          "method": false,
+                          "shorthand": true,
+                          "computed": false,
+                          "start": 776,
+                          "end": 786
+                        }
+                      ],
+                      "start": 761,
+                      "end": 788
+                    }
+                  ],
+                  "optional": false,
+                  "start": 746,
+                  "end": 789
+                },
+                {
+                  "type": "BinaryExpression",
+                  "left": {
+                    "type": "Identifier",
+                    "name": "sign",
+                    "start": 795,
+                    "end": 799
+                  },
+                  "operator": "/",
+                  "right": {
+                    "type": "Literal",
+                    "value": 24,
+                    "raw": "24",
+                    "start": 802,
+                    "end": 804
+                  },
+                  "start": 795,
+                  "end": 804
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "one hour in days relative to the ",
+                        "cooked": "one hour in days relative to the "
+                      },
+                      "tail": false,
+                      "start": 811,
+                      "end": 844
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "",
+                        "cooked": ""
+                      },
+                      "tail": true,
+                      "start": 852,
+                      "end": 852
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "label",
+                      "start": 846,
+                      "end": 851
+                    }
+                  ],
+                  "start": 810,
+                  "end": 853
+                }
+              ],
+              "optional": false,
+              "start": 724,
+              "end": 857
+            },
+            "start": 724,
+            "end": 858
+          }
+        ],
+        "start": 525,
+        "end": 860
+      },
+      "start": 434,
+      "end": 860
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 862,
+            "end": 868
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 869,
+            "end": 875
+          },
+          "optional": false,
+          "computed": false,
+          "start": 862,
+          "end": 875
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 879,
+            "end": 889
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Temporal",
+                      "start": 903,
+                      "end": 911
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "Duration",
+                      "start": 912,
+                      "end": 920
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 903,
+                    "end": 920
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 921,
+                      "end": 922
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 924,
+                      "end": 925
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 927,
+                      "end": 928
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 930,
+                      "end": 931
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 1,
+                      "raw": "1",
+                      "start": 933,
+                      "end": 934
+                    }
+                  ],
+                  "start": 899,
+                  "end": 935
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "total",
+                  "start": 936,
+                  "end": 941
+                },
+                "optional": false,
+                "computed": false,
+                "start": 899,
+                "end": 941
+              },
+              "arguments": [
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "unit",
+                        "start": 944,
+                        "end": 948
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "hour",
+                        "raw": "\"hour\"",
+                        "start": 950,
+                        "end": 956
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 944,
+                      "end": 956
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "relativeTo",
+                        "start": 958,
+                        "end": 968
+                      },
+                      "value": {
+                        "type": "Identifier",
+                        "name": "max",
+                        "start": 970,
+                        "end": 973
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 958,
+                      "end": 973
+                    }
+                  ],
+                  "start": 942,
+                  "end": 975
+                }
+              ],
+              "optional": false,
+              "start": 899,
+              "end": 976
+            },
+            "id": null,
+            "generator": false,
+            "start": 893,
+            "end": 976
+          },
+          {
+            "type": "Literal",
+            "value": "a positive duration relative to the maximum is out of range",
+            "raw": "\"a positive duration relative to the maximum is out of range\"",
+            "start": 980,
+            "end": 1041
+          }
+        ],
+        "optional": false,
+        "start": 862,
+        "end": 1043
+      },
+      "start": 862,
+      "end": 1044
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 1045,
+            "end": 1051
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 1052,
+            "end": 1058
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1045,
+          "end": 1058
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 1062,
+            "end": 1072
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Temporal",
+                      "start": 1086,
+                      "end": 1094
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "Duration",
+                      "start": 1095,
+                      "end": 1103
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 1086,
+                    "end": 1103
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 1104,
+                      "end": 1105
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 1107,
+                      "end": 1108
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 1110,
+                      "end": 1111
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 0,
+                      "raw": "0",
+                      "start": 1113,
+                      "end": 1114
+                    },
+                    {
+                      "type": "UnaryExpression",
+                      "operator": "-",
+                      "argument": {
+                        "type": "Literal",
+                        "value": 1,
+                        "raw": "1",
+                        "start": 1117,
+                        "end": 1118
+                      },
+                      "prefix": true,
+                      "start": 1116,
+                      "end": 1118
+                    }
+                  ],
+                  "start": 1082,
+                  "end": 1119
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "total",
+                  "start": 1120,
+                  "end": 1125
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1082,
+                "end": 1125
+              },
+              "arguments": [
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "unit",
+                        "start": 1128,
+                        "end": 1132
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "hour",
+                        "raw": "\"hour\"",
+                        "start": 1134,
+                        "end": 1140
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 1128,
+                      "end": 1140
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "relativeTo",
+                        "start": 1142,
+                        "end": 1152
+                      },
+                      "value": {
+                        "type": "Identifier",
+                        "name": "min",
+                        "start": 1154,
+                        "end": 1157
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 1142,
+                      "end": 1157
+                    }
+                  ],
+                  "start": 1126,
+                  "end": 1159
+                }
+              ],
+              "optional": false,
+              "start": 1082,
+              "end": 1160
+            },
+            "id": null,
+            "generator": false,
+            "start": 1076,
+            "end": 1160
+          },
+          {
+            "type": "Literal",
+            "value": "a negative duration relative to the minimum is out of range",
+            "raw": "\"a negative duration relative to the minimum is out of range\"",
+            "start": 1164,
+            "end": 1225
+          }
+        ],
+        "optional": false,
+        "start": 1045,
+        "end": 1227
+      },
+      "start": 1045,
+      "end": 1228
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1229
+}

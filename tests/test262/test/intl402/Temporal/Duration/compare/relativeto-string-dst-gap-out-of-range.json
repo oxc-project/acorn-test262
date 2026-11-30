@@ -1,0 +1,199 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 380,
+            "end": 386
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 387,
+            "end": 393
+          },
+          "optional": false,
+          "computed": false,
+          "start": 380,
+          "end": 393
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 397,
+            "end": 407
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 417,
+                    "end": 425
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "Duration",
+                    "start": 426,
+                    "end": 434
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 417,
+                  "end": 434
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "compare",
+                  "start": 435,
+                  "end": 442
+                },
+                "optional": false,
+                "computed": false,
+                "start": 417,
+                "end": 442
+              },
+              "arguments": [
+                {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Temporal",
+                      "start": 447,
+                      "end": 455
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "Duration",
+                      "start": 456,
+                      "end": 464
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 447,
+                    "end": 464
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": 1,
+                      "raw": "1",
+                      "start": 465,
+                      "end": 466
+                    }
+                  ],
+                  "start": 443,
+                  "end": 467
+                },
+                {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Temporal",
+                      "start": 473,
+                      "end": 481
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "Duration",
+                      "start": 482,
+                      "end": 490
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 473,
+                    "end": 490
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": 2,
+                      "raw": "2",
+                      "start": 491,
+                      "end": 492
+                    }
+                  ],
+                  "start": 469,
+                  "end": 493
+                },
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "relativeTo",
+                        "start": 497,
+                        "end": 507
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "+275760-10-05T02:30[Australia/Sydney]",
+                        "raw": "\"+275760-10-05T02:30[Australia/Sydney]\"",
+                        "start": 509,
+                        "end": 548
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 497,
+                      "end": 548
+                    }
+                  ],
+                  "start": 495,
+                  "end": 550
+                }
+              ],
+              "optional": false,
+              "start": 417,
+              "end": 551
+            },
+            "id": null,
+            "generator": false,
+            "start": 411,
+            "end": 551
+          },
+          {
+            "type": "Literal",
+            "value": "relativeTo string is outside the representable range",
+            "raw": "\"relativeTo string is outside the representable range\"",
+            "start": 555,
+            "end": 609
+          }
+        ],
+        "optional": false,
+        "start": 380,
+        "end": 611
+      },
+      "start": 380,
+      "end": 612
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 613
+}

@@ -1,0 +1,133 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 393,
+            "end": 399
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 400,
+            "end": 406
+          },
+          "optional": false,
+          "computed": false,
+          "start": 393,
+          "end": 406
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 410,
+            "end": 420
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Temporal",
+                      "start": 434,
+                      "end": 442
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "ZonedDateTime",
+                      "start": 443,
+                      "end": 456
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 434,
+                    "end": 456
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": null,
+                      "raw": "0n",
+                      "bigint": "0",
+                      "start": 457,
+                      "end": 459
+                    },
+                    {
+                      "type": "Literal",
+                      "value": "UTC",
+                      "raw": "\"UTC\"",
+                      "start": 461,
+                      "end": 466
+                    }
+                  ],
+                  "start": 430,
+                  "end": 467
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "equals",
+                  "start": 468,
+                  "end": 474
+                },
+                "optional": false,
+                "computed": false,
+                "start": 430,
+                "end": 474
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "+275760-10-05T02:30[Australia/Sydney]",
+                  "raw": "\"+275760-10-05T02:30[Australia/Sydney]\"",
+                  "start": 475,
+                  "end": 514
+                }
+              ],
+              "optional": false,
+              "start": 430,
+              "end": 515
+            },
+            "id": null,
+            "generator": false,
+            "start": 424,
+            "end": 515
+          },
+          {
+            "type": "Literal",
+            "value": "argument string is outside the representable range",
+            "raw": "\"argument string is outside the representable range\"",
+            "start": 519,
+            "end": 571
+          }
+        ],
+        "optional": false,
+        "start": 393,
+        "end": 573
+      },
+      "start": 393,
+      "end": 574
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 575
+}

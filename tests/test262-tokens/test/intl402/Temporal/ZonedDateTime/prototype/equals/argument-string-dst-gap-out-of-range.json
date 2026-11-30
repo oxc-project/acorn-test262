@@ -1,0 +1,164 @@
+[
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 393,
+    "end": 399
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 399,
+    "end": 400
+  },
+  {
+    "type": "Identifier",
+    "value": "throws",
+    "start": 400,
+    "end": 406
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 406,
+    "end": 407
+  },
+  {
+    "type": "Identifier",
+    "value": "RangeError",
+    "start": 410,
+    "end": 420
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 420,
+    "end": 421
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 424,
+    "end": 425
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 425,
+    "end": 426
+  },
+  {
+    "type": "Punctuator",
+    "value": "=>",
+    "start": 427,
+    "end": 429
+  },
+  {
+    "type": "Keyword",
+    "value": "new",
+    "start": 430,
+    "end": 433
+  },
+  {
+    "type": "Identifier",
+    "value": "Temporal",
+    "start": 434,
+    "end": 442
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 442,
+    "end": 443
+  },
+  {
+    "type": "Identifier",
+    "value": "ZonedDateTime",
+    "start": 443,
+    "end": 456
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 456,
+    "end": 457
+  },
+  {
+    "type": "Numeric",
+    "value": "0n",
+    "start": 457,
+    "end": 459
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 459,
+    "end": 460
+  },
+  {
+    "type": "String",
+    "value": "\"UTC\"",
+    "start": 461,
+    "end": 466
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 466,
+    "end": 467
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 467,
+    "end": 468
+  },
+  {
+    "type": "Identifier",
+    "value": "equals",
+    "start": 468,
+    "end": 474
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 474,
+    "end": 475
+  },
+  {
+    "type": "String",
+    "value": "\"+275760-10-05T02:30[Australia/Sydney]\"",
+    "start": 475,
+    "end": 514
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 514,
+    "end": 515
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 515,
+    "end": 516
+  },
+  {
+    "type": "String",
+    "value": "\"argument string is outside the representable range\"",
+    "start": 519,
+    "end": 571
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 572,
+    "end": 573
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 573,
+    "end": 574
+  }
+]

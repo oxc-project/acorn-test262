@@ -1,0 +1,500 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "minEpochNanoseconds",
+            "start": 289,
+            "end": 308
+          },
+          "init": {
+            "type": "UnaryExpression",
+            "operator": "-",
+            "argument": {
+              "type": "Literal",
+              "value": null,
+              "raw": "8_640_000_000_000_000_000_000n",
+              "bigint": "8640000000000000000000",
+              "start": 312,
+              "end": 342
+            },
+            "prefix": true,
+            "start": 311,
+            "end": 342
+          },
+          "start": 289,
+          "end": 342
+        }
+      ],
+      "start": 283,
+      "end": 343
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "maxEpochNanoseconds",
+            "start": 350,
+            "end": 369
+          },
+          "init": {
+            "type": "Literal",
+            "value": null,
+            "raw": "8_640_000_000_000_000_000_000n",
+            "bigint": "8640000000000000000000",
+            "start": 372,
+            "end": 402
+          },
+          "start": 350,
+          "end": 402
+        }
+      ],
+      "start": 344,
+      "end": 403
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "cases",
+            "start": 411,
+            "end": 416
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "UTC",
+                    "raw": "\"UTC\"",
+                    "start": 424,
+                    "end": 429
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "-271821-04-20T00:00:00+00:00[UTC]",
+                    "raw": "\"-271821-04-20T00:00:00+00:00[UTC]\"",
+                    "start": 431,
+                    "end": 466
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "+275760-09-13T00:00:00+00:00[UTC]",
+                    "raw": "\"+275760-09-13T00:00:00+00:00[UTC]\"",
+                    "start": 468,
+                    "end": 503
+                  }
+                ],
+                "start": 423,
+                "end": 504
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "+23:59",
+                    "raw": "\"+23:59\"",
+                    "start": 509,
+                    "end": 517
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "-271821-04-20T23:59:00+23:59[+23:59]",
+                    "raw": "\"-271821-04-20T23:59:00+23:59[+23:59]\"",
+                    "start": 519,
+                    "end": 557
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "+275760-09-13T23:59:00+23:59[+23:59]",
+                    "raw": "\"+275760-09-13T23:59:00+23:59[+23:59]\"",
+                    "start": 559,
+                    "end": 597
+                  }
+                ],
+                "start": 508,
+                "end": 598
+              },
+              {
+                "type": "ArrayExpression",
+                "elements": [
+                  {
+                    "type": "Literal",
+                    "value": "-23:59",
+                    "raw": "\"-23:59\"",
+                    "start": 603,
+                    "end": 611
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "-271821-04-19T00:01:00-23:59[-23:59]",
+                    "raw": "\"-271821-04-19T00:01:00-23:59[-23:59]\"",
+                    "start": 613,
+                    "end": 651
+                  },
+                  {
+                    "type": "Literal",
+                    "value": "+275760-09-12T00:01:00-23:59[-23:59]",
+                    "raw": "\"+275760-09-12T00:01:00-23:59[-23:59]\"",
+                    "start": 653,
+                    "end": 691
+                  }
+                ],
+                "start": 602,
+                "end": 692
+              }
+            ],
+            "start": 419,
+            "end": 694
+          },
+          "start": 411,
+          "end": 694
+        }
+      ],
+      "start": 405,
+      "end": 695
+    },
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "ArrayPattern",
+              "elements": [
+                {
+                  "type": "Identifier",
+                  "name": "timeZone",
+                  "start": 709,
+                  "end": 717
+                },
+                {
+                  "type": "Identifier",
+                  "name": "expectedMin",
+                  "start": 719,
+                  "end": 730
+                },
+                {
+                  "type": "Identifier",
+                  "name": "expectedMax",
+                  "start": 732,
+                  "end": 743
+                }
+              ],
+              "start": 708,
+              "end": 744
+            },
+            "init": null,
+            "start": 708,
+            "end": 744
+          }
+        ],
+        "start": 702,
+        "end": 744
+      },
+      "right": {
+        "type": "Identifier",
+        "name": "cases",
+        "start": 748,
+        "end": 753
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 759,
+                  "end": 765
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 766,
+                  "end": 775
+                },
+                "optional": false,
+                "computed": false,
+                "start": 759,
+                "end": 775
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "NewExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "object": {
+                          "type": "Identifier",
+                          "name": "Temporal",
+                          "start": 785,
+                          "end": 793
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "ZonedDateTime",
+                          "start": 794,
+                          "end": 807
+                        },
+                        "optional": false,
+                        "computed": false,
+                        "start": 785,
+                        "end": 807
+                      },
+                      "arguments": [
+                        {
+                          "type": "Identifier",
+                          "name": "minEpochNanoseconds",
+                          "start": 808,
+                          "end": 827
+                        },
+                        {
+                          "type": "Identifier",
+                          "name": "timeZone",
+                          "start": 829,
+                          "end": 837
+                        }
+                      ],
+                      "start": 781,
+                      "end": 838
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "toString",
+                      "start": 839,
+                      "end": 847
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 781,
+                    "end": 847
+                  },
+                  "arguments": [],
+                  "optional": false,
+                  "start": 781,
+                  "end": 849
+                },
+                {
+                  "type": "Identifier",
+                  "name": "expectedMin",
+                  "start": 855,
+                  "end": 866
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "minimum epoch nanoseconds in ",
+                        "cooked": "minimum epoch nanoseconds in "
+                      },
+                      "tail": false,
+                      "start": 873,
+                      "end": 902
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "",
+                        "cooked": ""
+                      },
+                      "tail": true,
+                      "start": 913,
+                      "end": 913
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "timeZone",
+                      "start": 904,
+                      "end": 912
+                    }
+                  ],
+                  "start": 872,
+                  "end": 914
+                }
+              ],
+              "optional": false,
+              "start": 759,
+              "end": 918
+            },
+            "start": 759,
+            "end": 919
+          },
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 922,
+                  "end": 928
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "sameValue",
+                  "start": 929,
+                  "end": 938
+                },
+                "optional": false,
+                "computed": false,
+                "start": 922,
+                "end": 938
+              },
+              "arguments": [
+                {
+                  "type": "CallExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "NewExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "object": {
+                          "type": "Identifier",
+                          "name": "Temporal",
+                          "start": 948,
+                          "end": 956
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "ZonedDateTime",
+                          "start": 957,
+                          "end": 970
+                        },
+                        "optional": false,
+                        "computed": false,
+                        "start": 948,
+                        "end": 970
+                      },
+                      "arguments": [
+                        {
+                          "type": "Identifier",
+                          "name": "maxEpochNanoseconds",
+                          "start": 971,
+                          "end": 990
+                        },
+                        {
+                          "type": "Identifier",
+                          "name": "timeZone",
+                          "start": 992,
+                          "end": 1000
+                        }
+                      ],
+                      "start": 944,
+                      "end": 1001
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "toString",
+                      "start": 1002,
+                      "end": 1010
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 944,
+                    "end": 1010
+                  },
+                  "arguments": [],
+                  "optional": false,
+                  "start": 944,
+                  "end": 1012
+                },
+                {
+                  "type": "Identifier",
+                  "name": "expectedMax",
+                  "start": 1018,
+                  "end": 1029
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "maximum epoch nanoseconds in ",
+                        "cooked": "maximum epoch nanoseconds in "
+                      },
+                      "tail": false,
+                      "start": 1036,
+                      "end": 1065
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "",
+                        "cooked": ""
+                      },
+                      "tail": true,
+                      "start": 1076,
+                      "end": 1076
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "timeZone",
+                      "start": 1067,
+                      "end": 1075
+                    }
+                  ],
+                  "start": 1035,
+                  "end": 1077
+                }
+              ],
+              "optional": false,
+              "start": 922,
+              "end": 1081
+            },
+            "start": 922,
+            "end": 1082
+          }
+        ],
+        "start": 755,
+        "end": 1084
+      },
+      "start": 697,
+      "end": 1084
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1085
+}

@@ -1,0 +1,377 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "disambiguation",
+              "start": 382,
+              "end": 396
+            },
+            "init": null,
+            "start": 382,
+            "end": 396
+          }
+        ],
+        "start": 376,
+        "end": 396
+      },
+      "right": {
+        "type": "ArrayExpression",
+        "elements": [
+          {
+            "type": "Literal",
+            "value": "compatible",
+            "raw": "\"compatible\"",
+            "start": 401,
+            "end": 413
+          },
+          {
+            "type": "Literal",
+            "value": "earlier",
+            "raw": "\"earlier\"",
+            "start": 415,
+            "end": 424
+          },
+          {
+            "type": "Literal",
+            "value": "later",
+            "raw": "\"later\"",
+            "start": 426,
+            "end": 433
+          },
+          {
+            "type": "Literal",
+            "value": "reject",
+            "raw": "\"reject\"",
+            "start": 435,
+            "end": 443
+          }
+        ],
+        "start": 400,
+        "end": 444
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 450,
+                  "end": 456
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "throws",
+                  "start": 457,
+                  "end": 463
+                },
+                "optional": false,
+                "computed": false,
+                "start": 450,
+                "end": 463
+              },
+              "arguments": [
+                {
+                  "type": "Identifier",
+                  "name": "RangeError",
+                  "start": 469,
+                  "end": 479
+                },
+                {
+                  "type": "ArrowFunctionExpression",
+                  "expression": true,
+                  "async": false,
+                  "params": [],
+                  "body": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "MemberExpression",
+                        "object": {
+                          "type": "Identifier",
+                          "name": "Temporal",
+                          "start": 491,
+                          "end": 499
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "ZonedDateTime",
+                          "start": 500,
+                          "end": 513
+                        },
+                        "optional": false,
+                        "computed": false,
+                        "start": 491,
+                        "end": 513
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "from",
+                        "start": 514,
+                        "end": 518
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 491,
+                      "end": 518
+                    },
+                    "arguments": [
+                      {
+                        "type": "Literal",
+                        "value": "+275760-10-05T02:30[Australia/Sydney]",
+                        "raw": "\"+275760-10-05T02:30[Australia/Sydney]\"",
+                        "start": 519,
+                        "end": 558
+                      },
+                      {
+                        "type": "ObjectExpression",
+                        "properties": [
+                          {
+                            "type": "Property",
+                            "kind": "init",
+                            "key": {
+                              "type": "Identifier",
+                              "name": "disambiguation",
+                              "start": 562,
+                              "end": 576
+                            },
+                            "value": {
+                              "type": "Identifier",
+                              "name": "disambiguation",
+                              "start": 562,
+                              "end": 576
+                            },
+                            "method": false,
+                            "shorthand": true,
+                            "computed": false,
+                            "start": 562,
+                            "end": 576
+                          }
+                        ],
+                        "start": 560,
+                        "end": 578
+                      }
+                    ],
+                    "optional": false,
+                    "start": 491,
+                    "end": 579
+                  },
+                  "id": null,
+                  "generator": false,
+                  "start": 485,
+                  "end": 579
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "out-of-range wall-clock time in a DST gap should throw (disambiguation: ",
+                        "cooked": "out-of-range wall-clock time in a DST gap should throw (disambiguation: "
+                      },
+                      "tail": false,
+                      "start": 586,
+                      "end": 658
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": ")",
+                        "cooked": ")"
+                      },
+                      "tail": true,
+                      "start": 675,
+                      "end": 676
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "disambiguation",
+                      "start": 660,
+                      "end": 674
+                    }
+                  ],
+                  "start": 585,
+                  "end": 677
+                }
+              ],
+              "optional": false,
+              "start": 450,
+              "end": 681
+            },
+            "start": 450,
+            "end": 682
+          }
+        ],
+        "start": 446,
+        "end": 684
+      },
+      "start": 371,
+      "end": 684
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 686,
+            "end": 692
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 693,
+            "end": 699
+          },
+          "optional": false,
+          "computed": false,
+          "start": 686,
+          "end": 699
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 703,
+            "end": 713
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 723,
+                    "end": 731
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "ZonedDateTime",
+                    "start": 732,
+                    "end": 745
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 723,
+                  "end": 745
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "from",
+                  "start": 746,
+                  "end": 750
+                },
+                "optional": false,
+                "computed": false,
+                "start": 723,
+                "end": 750
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "+275760-10-05T02:30+10:00[Australia/Sydney]",
+                  "raw": "\"+275760-10-05T02:30+10:00[Australia/Sydney]\"",
+                  "start": 751,
+                  "end": 796
+                },
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "offset",
+                        "start": 800,
+                        "end": 806
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "ignore",
+                        "raw": "\"ignore\"",
+                        "start": 808,
+                        "end": 816
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 800,
+                      "end": 816
+                    }
+                  ],
+                  "start": 798,
+                  "end": 818
+                }
+              ],
+              "optional": false,
+              "start": 723,
+              "end": 819
+            },
+            "id": null,
+            "generator": false,
+            "start": 717,
+            "end": 819
+          },
+          {
+            "type": "TemplateLiteral",
+            "quasis": [
+              {
+                "type": "TemplateElement",
+                "value": {
+                  "raw": "out-of-range wall-clock time in DST gap with offset: \"ignore\" is outside the representable range",
+                  "cooked": "out-of-range wall-clock time in DST gap with offset: \"ignore\" is outside the representable range"
+                },
+                "tail": true,
+                "start": 824,
+                "end": 920
+              }
+            ],
+            "expressions": [],
+            "start": 823,
+            "end": 921
+          }
+        ],
+        "optional": false,
+        "start": 686,
+        "end": 923
+      },
+      "start": 686,
+      "end": 924
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 925
+}

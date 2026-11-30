@@ -1,0 +1,245 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "invalidStrings",
+            "start": 314,
+            "end": 328
+          },
+          "init": {
+            "type": "ArrayExpression",
+            "elements": [
+              {
+                "type": "Literal",
+                "value": "-271821-04-20[Asia/Tokyo]",
+                "raw": "\"-271821-04-20[Asia/Tokyo]\"",
+                "start": 335,
+                "end": 362
+              },
+              {
+                "type": "Literal",
+                "value": "-271821-04-20T00:00[Asia/Tokyo]",
+                "raw": "\"-271821-04-20T00:00[Asia/Tokyo]\"",
+                "start": 366,
+                "end": 399
+              },
+              {
+                "type": "Literal",
+                "value": "-271821-04-20T04:59:59.999999999[Etc/GMT-5]",
+                "raw": "\"-271821-04-20T04:59:59.999999999[Etc/GMT-5]\"",
+                "start": 403,
+                "end": 448
+              },
+              {
+                "type": "Literal",
+                "value": "+275760-09-13[America/New_York]",
+                "raw": "\"+275760-09-13[America/New_York]\"",
+                "start": 452,
+                "end": 485
+              },
+              {
+                "type": "Literal",
+                "value": "+275760-09-13T00:00[America/New_York]",
+                "raw": "\"+275760-09-13T00:00[America/New_York]\"",
+                "start": 489,
+                "end": 528
+              },
+              {
+                "type": "Literal",
+                "value": "+275760-09-12T19:00:00.000000001[Etc/GMT+5]",
+                "raw": "\"+275760-09-12T19:00:00.000000001[Etc/GMT+5]\"",
+                "start": 532,
+                "end": 577
+              }
+            ],
+            "start": 331,
+            "end": 580
+          },
+          "start": 314,
+          "end": 580
+        }
+      ],
+      "start": 308,
+      "end": 581
+    },
+    {
+      "type": "ForOfStatement",
+      "await": false,
+      "left": {
+        "type": "VariableDeclaration",
+        "kind": "const",
+        "declarations": [
+          {
+            "type": "VariableDeclarator",
+            "id": {
+              "type": "Identifier",
+              "name": "arg",
+              "start": 594,
+              "end": 597
+            },
+            "init": null,
+            "start": 594,
+            "end": 597
+          }
+        ],
+        "start": 588,
+        "end": 597
+      },
+      "right": {
+        "type": "Identifier",
+        "name": "invalidStrings",
+        "start": 601,
+        "end": 615
+      },
+      "body": {
+        "type": "BlockStatement",
+        "body": [
+          {
+            "type": "ExpressionStatement",
+            "expression": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "assert",
+                  "start": 621,
+                  "end": 627
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "throws",
+                  "start": 628,
+                  "end": 634
+                },
+                "optional": false,
+                "computed": false,
+                "start": 621,
+                "end": 634
+              },
+              "arguments": [
+                {
+                  "type": "Identifier",
+                  "name": "RangeError",
+                  "start": 640,
+                  "end": 650
+                },
+                {
+                  "type": "ArrowFunctionExpression",
+                  "expression": true,
+                  "async": false,
+                  "params": [],
+                  "body": {
+                    "type": "CallExpression",
+                    "callee": {
+                      "type": "MemberExpression",
+                      "object": {
+                        "type": "MemberExpression",
+                        "object": {
+                          "type": "Identifier",
+                          "name": "Temporal",
+                          "start": 662,
+                          "end": 670
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "ZonedDateTime",
+                          "start": 671,
+                          "end": 684
+                        },
+                        "optional": false,
+                        "computed": false,
+                        "start": 662,
+                        "end": 684
+                      },
+                      "property": {
+                        "type": "Identifier",
+                        "name": "from",
+                        "start": 685,
+                        "end": 689
+                      },
+                      "optional": false,
+                      "computed": false,
+                      "start": 662,
+                      "end": 689
+                    },
+                    "arguments": [
+                      {
+                        "type": "Identifier",
+                        "name": "arg",
+                        "start": 690,
+                        "end": 693
+                      }
+                    ],
+                    "optional": false,
+                    "start": 662,
+                    "end": 694
+                  },
+                  "id": null,
+                  "generator": false,
+                  "start": 656,
+                  "end": 694
+                },
+                {
+                  "type": "TemplateLiteral",
+                  "quasis": [
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "exact time of \"",
+                        "cooked": "exact time of \""
+                      },
+                      "tail": false,
+                      "start": 701,
+                      "end": 716
+                    },
+                    {
+                      "type": "TemplateElement",
+                      "value": {
+                        "raw": "\" is outside the representable range of ZonedDateTime",
+                        "cooked": "\" is outside the representable range of ZonedDateTime"
+                      },
+                      "tail": true,
+                      "start": 722,
+                      "end": 775
+                    }
+                  ],
+                  "expressions": [
+                    {
+                      "type": "Identifier",
+                      "name": "arg",
+                      "start": 718,
+                      "end": 721
+                    }
+                  ],
+                  "start": 700,
+                  "end": 776
+                }
+              ],
+              "optional": false,
+              "start": 621,
+              "end": 780
+            },
+            "start": 621,
+            "end": 781
+          }
+        ],
+        "start": 617,
+        "end": 783
+      },
+      "start": 583,
+      "end": 783
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 784
+}
