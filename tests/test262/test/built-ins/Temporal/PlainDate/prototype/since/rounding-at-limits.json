@@ -1,0 +1,2626 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "min",
+            "start": 392,
+            "end": 395
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 402,
+                "end": 410
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PlainDate",
+                "start": 411,
+                "end": 420
+              },
+              "optional": false,
+              "computed": false,
+              "start": 402,
+              "end": 420
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": 271821,
+                  "raw": "271821",
+                  "start": 422,
+                  "end": 428
+                },
+                "prefix": true,
+                "start": 421,
+                "end": 428
+              },
+              {
+                "type": "Literal",
+                "value": 4,
+                "raw": "4",
+                "start": 430,
+                "end": 431
+              },
+              {
+                "type": "Literal",
+                "value": 19,
+                "raw": "19",
+                "start": 433,
+                "end": 435
+              }
+            ],
+            "start": 398,
+            "end": 436
+          },
+          "start": 392,
+          "end": 436
+        }
+      ],
+      "start": 386,
+      "end": 437
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "max",
+            "start": 444,
+            "end": 447
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 454,
+                "end": 462
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PlainDate",
+                "start": 463,
+                "end": 472
+              },
+              "optional": false,
+              "computed": false,
+              "start": 454,
+              "end": 472
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 275760,
+                "raw": "275760",
+                "start": 473,
+                "end": 479
+              },
+              {
+                "type": "Literal",
+                "value": 9,
+                "raw": "9",
+                "start": 481,
+                "end": 482
+              },
+              {
+                "type": "Literal",
+                "value": 13,
+                "raw": "13",
+                "start": 484,
+                "end": 486
+              }
+            ],
+            "start": 450,
+            "end": 487
+          },
+          "start": 444,
+          "end": 487
+        }
+      ],
+      "start": 438,
+      "end": 488
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 490,
+            "end": 505
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 506,
+            "end": 520
+          },
+          "optional": false,
+          "computed": false,
+          "start": 490,
+          "end": 520
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "max",
+                "start": 524,
+                "end": 527
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 528,
+                "end": 533
+              },
+              "optional": false,
+              "computed": false,
+              "start": 524,
+              "end": 533
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "min",
+                "start": 534,
+                "end": 537
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "largestUnit",
+                      "start": 541,
+                      "end": 552
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "day",
+                      "raw": "\"day\"",
+                      "start": 554,
+                      "end": 559
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 541,
+                    "end": 559
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 561,
+                      "end": 573
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "day",
+                      "raw": "\"day\"",
+                      "start": 575,
+                      "end": 580
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 561,
+                    "end": 580
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingIncrement",
+                      "start": 582,
+                      "end": 599
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 2,
+                      "raw": "2",
+                      "start": 601,
+                      "end": 602
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 582,
+                    "end": 602
+                  }
+                ],
+                "start": 539,
+                "end": 604
+              }
+            ],
+            "optional": false,
+            "start": 524,
+            "end": 605
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 609,
+            "end": 610
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 612,
+            "end": 613
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 615,
+            "end": 616
+          },
+          {
+            "type": "Literal",
+            "value": 200000000,
+            "raw": "200000000",
+            "start": 618,
+            "end": 627
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 629,
+            "end": 630
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 632,
+            "end": 633
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 635,
+            "end": 636
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 638,
+            "end": 639
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 641,
+            "end": 642
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 644,
+            "end": 645
+          },
+          {
+            "type": "Literal",
+            "value": "truncating to 2-day increments from the maximum to the minimum",
+            "raw": "\"truncating to 2-day increments from the maximum to the minimum\"",
+            "start": 649,
+            "end": 713
+          }
+        ],
+        "optional": false,
+        "start": 490,
+        "end": 715
+      },
+      "start": 490,
+      "end": 716
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 717,
+            "end": 732
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 733,
+            "end": 747
+          },
+          "optional": false,
+          "computed": false,
+          "start": 717,
+          "end": 747
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "min",
+                "start": 751,
+                "end": 754
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 755,
+                "end": 760
+              },
+              "optional": false,
+              "computed": false,
+              "start": 751,
+              "end": 760
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "max",
+                "start": 761,
+                "end": 764
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "largestUnit",
+                      "start": 768,
+                      "end": 779
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "day",
+                      "raw": "\"day\"",
+                      "start": 781,
+                      "end": 786
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 768,
+                    "end": 786
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 788,
+                      "end": 800
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "day",
+                      "raw": "\"day\"",
+                      "start": 802,
+                      "end": 807
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 788,
+                    "end": 807
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingIncrement",
+                      "start": 809,
+                      "end": 826
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 2,
+                      "raw": "2",
+                      "start": 828,
+                      "end": 829
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 809,
+                    "end": 829
+                  }
+                ],
+                "start": 766,
+                "end": 831
+              }
+            ],
+            "optional": false,
+            "start": 751,
+            "end": 832
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 836,
+            "end": 837
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 839,
+            "end": 840
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 842,
+            "end": 843
+          },
+          {
+            "type": "UnaryExpression",
+            "operator": "-",
+            "argument": {
+              "type": "Literal",
+              "value": 200000000,
+              "raw": "200000000",
+              "start": 846,
+              "end": 855
+            },
+            "prefix": true,
+            "start": 845,
+            "end": 855
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 857,
+            "end": 858
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 860,
+            "end": 861
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 863,
+            "end": 864
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 866,
+            "end": 867
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 869,
+            "end": 870
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 872,
+            "end": 873
+          },
+          {
+            "type": "Literal",
+            "value": "truncating to 2-day increments from the minimum to the maximum",
+            "raw": "\"truncating to 2-day increments from the minimum to the maximum\"",
+            "start": 877,
+            "end": 941
+          }
+        ],
+        "optional": false,
+        "start": 717,
+        "end": 943
+      },
+      "start": 717,
+      "end": 944
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 945,
+            "end": 960
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 961,
+            "end": 975
+          },
+          "optional": false,
+          "computed": false,
+          "start": 945,
+          "end": 975
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "max",
+                "start": 979,
+                "end": 982
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 983,
+                "end": 988
+              },
+              "optional": false,
+              "computed": false,
+              "start": 979,
+              "end": 988
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "min",
+                "start": 989,
+                "end": 992
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "largestUnit",
+                      "start": 996,
+                      "end": 1007
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "day",
+                      "raw": "\"day\"",
+                      "start": 1009,
+                      "end": 1014
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 996,
+                    "end": 1014
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 1016,
+                      "end": 1028
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "day",
+                      "raw": "\"day\"",
+                      "start": 1030,
+                      "end": 1035
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1016,
+                    "end": 1035
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingIncrement",
+                      "start": 1037,
+                      "end": 1054
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 2,
+                      "raw": "2",
+                      "start": 1056,
+                      "end": 1057
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1037,
+                    "end": 1057
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 1059,
+                      "end": 1071
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "expand",
+                      "raw": "\"expand\"",
+                      "start": 1073,
+                      "end": 1081
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1059,
+                    "end": 1081
+                  }
+                ],
+                "start": 994,
+                "end": 1083
+              }
+            ],
+            "optional": false,
+            "start": 979,
+            "end": 1084
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1088,
+            "end": 1089
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1091,
+            "end": 1092
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1094,
+            "end": 1095
+          },
+          {
+            "type": "Literal",
+            "value": 200000002,
+            "raw": "200000002",
+            "start": 1097,
+            "end": 1106
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1108,
+            "end": 1109
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1111,
+            "end": 1112
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1114,
+            "end": 1115
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1117,
+            "end": 1118
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1120,
+            "end": 1121
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1123,
+            "end": 1124
+          },
+          {
+            "type": "Literal",
+            "value": "expanding to 2-day increments from the maximum to the minimum",
+            "raw": "\"expanding to 2-day increments from the maximum to the minimum\"",
+            "start": 1128,
+            "end": 1191
+          }
+        ],
+        "optional": false,
+        "start": 945,
+        "end": 1193
+      },
+      "start": 945,
+      "end": 1194
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 1195,
+            "end": 1210
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 1211,
+            "end": 1225
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1195,
+          "end": 1225
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "min",
+                "start": 1229,
+                "end": 1232
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 1233,
+                "end": 1238
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1229,
+              "end": 1238
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "max",
+                "start": 1239,
+                "end": 1242
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "largestUnit",
+                      "start": 1246,
+                      "end": 1257
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "day",
+                      "raw": "\"day\"",
+                      "start": 1259,
+                      "end": 1264
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1246,
+                    "end": 1264
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 1266,
+                      "end": 1278
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "day",
+                      "raw": "\"day\"",
+                      "start": 1280,
+                      "end": 1285
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1266,
+                    "end": 1285
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingIncrement",
+                      "start": 1287,
+                      "end": 1304
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 2,
+                      "raw": "2",
+                      "start": 1306,
+                      "end": 1307
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1287,
+                    "end": 1307
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 1309,
+                      "end": 1321
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "expand",
+                      "raw": "\"expand\"",
+                      "start": 1323,
+                      "end": 1331
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1309,
+                    "end": 1331
+                  }
+                ],
+                "start": 1244,
+                "end": 1333
+              }
+            ],
+            "optional": false,
+            "start": 1229,
+            "end": 1334
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1338,
+            "end": 1339
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1341,
+            "end": 1342
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1344,
+            "end": 1345
+          },
+          {
+            "type": "UnaryExpression",
+            "operator": "-",
+            "argument": {
+              "type": "Literal",
+              "value": 200000002,
+              "raw": "200000002",
+              "start": 1348,
+              "end": 1357
+            },
+            "prefix": true,
+            "start": 1347,
+            "end": 1357
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1359,
+            "end": 1360
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1362,
+            "end": 1363
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1365,
+            "end": 1366
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1368,
+            "end": 1369
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1371,
+            "end": 1372
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1374,
+            "end": 1375
+          },
+          {
+            "type": "Literal",
+            "value": "expanding to 2-day increments from the minimum to the maximum",
+            "raw": "\"expanding to 2-day increments from the minimum to the maximum\"",
+            "start": 1379,
+            "end": 1442
+          }
+        ],
+        "optional": false,
+        "start": 1195,
+        "end": 1444
+      },
+      "start": 1195,
+      "end": 1445
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "minPlusOneDay",
+            "start": 1453,
+            "end": 1466
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 1473,
+                "end": 1481
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PlainDate",
+                "start": 1482,
+                "end": 1491
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1473,
+              "end": 1491
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": 271821,
+                  "raw": "271821",
+                  "start": 1493,
+                  "end": 1499
+                },
+                "prefix": true,
+                "start": 1492,
+                "end": 1499
+              },
+              {
+                "type": "Literal",
+                "value": 4,
+                "raw": "4",
+                "start": 1501,
+                "end": 1502
+              },
+              {
+                "type": "Literal",
+                "value": 20,
+                "raw": "20",
+                "start": 1504,
+                "end": 1506
+              }
+            ],
+            "start": 1469,
+            "end": 1507
+          },
+          "start": 1453,
+          "end": 1507
+        }
+      ],
+      "start": 1447,
+      "end": 1508
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "minPlusOneWeek",
+            "start": 1515,
+            "end": 1529
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 1536,
+                "end": 1544
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PlainDate",
+                "start": 1545,
+                "end": 1554
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1536,
+              "end": 1554
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": 271821,
+                  "raw": "271821",
+                  "start": 1556,
+                  "end": 1562
+                },
+                "prefix": true,
+                "start": 1555,
+                "end": 1562
+              },
+              {
+                "type": "Literal",
+                "value": 4,
+                "raw": "4",
+                "start": 1564,
+                "end": 1565
+              },
+              {
+                "type": "Literal",
+                "value": 26,
+                "raw": "26",
+                "start": 1567,
+                "end": 1569
+              }
+            ],
+            "start": 1532,
+            "end": 1570
+          },
+          "start": 1515,
+          "end": 1570
+        }
+      ],
+      "start": 1509,
+      "end": 1571
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "minPlusOneMonth",
+            "start": 1578,
+            "end": 1593
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 1600,
+                "end": 1608
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PlainDate",
+                "start": 1609,
+                "end": 1618
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1600,
+              "end": 1618
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": 271821,
+                  "raw": "271821",
+                  "start": 1620,
+                  "end": 1626
+                },
+                "prefix": true,
+                "start": 1619,
+                "end": 1626
+              },
+              {
+                "type": "Literal",
+                "value": 5,
+                "raw": "5",
+                "start": 1628,
+                "end": 1629
+              },
+              {
+                "type": "Literal",
+                "value": 19,
+                "raw": "19",
+                "start": 1631,
+                "end": 1633
+              }
+            ],
+            "start": 1596,
+            "end": 1634
+          },
+          "start": 1578,
+          "end": 1634
+        }
+      ],
+      "start": 1572,
+      "end": 1635
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "minPlusOneYear",
+            "start": 1642,
+            "end": 1656
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 1663,
+                "end": 1671
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PlainDate",
+                "start": 1672,
+                "end": 1681
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1663,
+              "end": 1681
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": 271820,
+                  "raw": "271820",
+                  "start": 1683,
+                  "end": 1689
+                },
+                "prefix": true,
+                "start": 1682,
+                "end": 1689
+              },
+              {
+                "type": "Literal",
+                "value": 4,
+                "raw": "4",
+                "start": 1691,
+                "end": 1692
+              },
+              {
+                "type": "Literal",
+                "value": 19,
+                "raw": "19",
+                "start": 1694,
+                "end": 1696
+              }
+            ],
+            "start": 1659,
+            "end": 1697
+          },
+          "start": 1642,
+          "end": 1697
+        }
+      ],
+      "start": 1636,
+      "end": 1698
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 1700,
+            "end": 1715
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 1716,
+            "end": 1730
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1700,
+          "end": 1730
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "min",
+                "start": 1734,
+                "end": 1737
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 1738,
+                "end": 1743
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1734,
+              "end": 1743
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "minPlusOneDay",
+                "start": 1744,
+                "end": 1757
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingIncrement",
+                      "start": 1761,
+                      "end": 1778
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": 2,
+                      "raw": "2",
+                      "start": 1780,
+                      "end": 1781
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1761,
+                    "end": 1781
+                  },
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "roundingMode",
+                      "start": 1783,
+                      "end": 1795
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "expand",
+                      "raw": "\"expand\"",
+                      "start": 1797,
+                      "end": 1805
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1783,
+                    "end": 1805
+                  }
+                ],
+                "start": 1759,
+                "end": 1807
+              }
+            ],
+            "optional": false,
+            "start": 1734,
+            "end": 1808
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1812,
+            "end": 1813
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1815,
+            "end": 1816
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1818,
+            "end": 1819
+          },
+          {
+            "type": "UnaryExpression",
+            "operator": "-",
+            "argument": {
+              "type": "Literal",
+              "value": 2,
+              "raw": "2",
+              "start": 1822,
+              "end": 1823
+            },
+            "prefix": true,
+            "start": 1821,
+            "end": 1823
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1825,
+            "end": 1826
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1828,
+            "end": 1829
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1831,
+            "end": 1832
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1834,
+            "end": 1835
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1837,
+            "end": 1838
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1840,
+            "end": 1841
+          },
+          {
+            "type": "Literal",
+            "value": "expanding one day to 2-day increments at the minimum",
+            "raw": "\"expanding one day to 2-day increments at the minimum\"",
+            "start": 1845,
+            "end": 1899
+          }
+        ],
+        "optional": false,
+        "start": 1700,
+        "end": 1901
+      },
+      "start": 1700,
+      "end": 1902
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 1903,
+            "end": 1918
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 1919,
+            "end": 1933
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1903,
+          "end": 1933
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "min",
+                "start": 1937,
+                "end": 1940
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 1941,
+                "end": 1946
+              },
+              "optional": false,
+              "computed": false,
+              "start": 1937,
+              "end": 1946
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "minPlusOneWeek",
+                "start": 1947,
+                "end": 1961
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 1965,
+                      "end": 1977
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "week",
+                      "raw": "\"week\"",
+                      "start": 1979,
+                      "end": 1985
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 1965,
+                    "end": 1985
+                  }
+                ],
+                "start": 1963,
+                "end": 1987
+              }
+            ],
+            "optional": false,
+            "start": 1937,
+            "end": 1988
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1992,
+            "end": 1993
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 1995,
+            "end": 1996
+          },
+          {
+            "type": "UnaryExpression",
+            "operator": "-",
+            "argument": {
+              "type": "Literal",
+              "value": 1,
+              "raw": "1",
+              "start": 1999,
+              "end": 2000
+            },
+            "prefix": true,
+            "start": 1998,
+            "end": 2000
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2002,
+            "end": 2003
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2005,
+            "end": 2006
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2008,
+            "end": 2009
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2011,
+            "end": 2012
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2014,
+            "end": 2015
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2017,
+            "end": 2018
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2020,
+            "end": 2021
+          },
+          {
+            "type": "Literal",
+            "value": "rounding one week to weeks at the minimum",
+            "raw": "\"rounding one week to weeks at the minimum\"",
+            "start": 2025,
+            "end": 2068
+          }
+        ],
+        "optional": false,
+        "start": 1903,
+        "end": 2070
+      },
+      "start": 1903,
+      "end": 2071
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 2072,
+            "end": 2087
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 2088,
+            "end": 2102
+          },
+          "optional": false,
+          "computed": false,
+          "start": 2072,
+          "end": 2102
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "min",
+                "start": 2106,
+                "end": 2109
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 2110,
+                "end": 2115
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2106,
+              "end": 2115
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "minPlusOneMonth",
+                "start": 2116,
+                "end": 2131
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 2135,
+                      "end": 2147
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "month",
+                      "raw": "\"month\"",
+                      "start": 2149,
+                      "end": 2156
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 2135,
+                    "end": 2156
+                  }
+                ],
+                "start": 2133,
+                "end": 2158
+              }
+            ],
+            "optional": false,
+            "start": 2106,
+            "end": 2159
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2163,
+            "end": 2164
+          },
+          {
+            "type": "UnaryExpression",
+            "operator": "-",
+            "argument": {
+              "type": "Literal",
+              "value": 1,
+              "raw": "1",
+              "start": 2167,
+              "end": 2168
+            },
+            "prefix": true,
+            "start": 2166,
+            "end": 2168
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2170,
+            "end": 2171
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2173,
+            "end": 2174
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2176,
+            "end": 2177
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2179,
+            "end": 2180
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2182,
+            "end": 2183
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2185,
+            "end": 2186
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2188,
+            "end": 2189
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2191,
+            "end": 2192
+          },
+          {
+            "type": "Literal",
+            "value": "rounding one month to months at the minimum",
+            "raw": "\"rounding one month to months at the minimum\"",
+            "start": 2196,
+            "end": 2241
+          }
+        ],
+        "optional": false,
+        "start": 2072,
+        "end": 2243
+      },
+      "start": 2072,
+      "end": 2244
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 2245,
+            "end": 2260
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 2261,
+            "end": 2275
+          },
+          "optional": false,
+          "computed": false,
+          "start": 2245,
+          "end": 2275
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "min",
+                "start": 2279,
+                "end": 2282
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 2283,
+                "end": 2288
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2279,
+              "end": 2288
+            },
+            "arguments": [
+              {
+                "type": "Identifier",
+                "name": "minPlusOneYear",
+                "start": 2289,
+                "end": 2303
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 2307,
+                      "end": 2319
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "year",
+                      "raw": "\"year\"",
+                      "start": 2321,
+                      "end": 2327
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 2307,
+                    "end": 2327
+                  }
+                ],
+                "start": 2305,
+                "end": 2329
+              }
+            ],
+            "optional": false,
+            "start": 2279,
+            "end": 2330
+          },
+          {
+            "type": "UnaryExpression",
+            "operator": "-",
+            "argument": {
+              "type": "Literal",
+              "value": 1,
+              "raw": "1",
+              "start": 2335,
+              "end": 2336
+            },
+            "prefix": true,
+            "start": 2334,
+            "end": 2336
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2338,
+            "end": 2339
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2341,
+            "end": 2342
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2344,
+            "end": 2345
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2347,
+            "end": 2348
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2350,
+            "end": 2351
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2353,
+            "end": 2354
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2356,
+            "end": 2357
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2359,
+            "end": 2360
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2362,
+            "end": 2363
+          },
+          {
+            "type": "Literal",
+            "value": "rounding one year to years at the minimum",
+            "raw": "\"rounding one year to years at the minimum\"",
+            "start": 2367,
+            "end": 2410
+          }
+        ],
+        "optional": false,
+        "start": 2245,
+        "end": 2412
+      },
+      "start": 2245,
+      "end": 2413
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 2508,
+            "end": 2523
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 2524,
+            "end": 2538
+          },
+          "optional": false,
+          "computed": false,
+          "start": 2508,
+          "end": 2538
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 2546,
+                    "end": 2554
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "PlainDate",
+                    "start": 2555,
+                    "end": 2564
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 2546,
+                  "end": 2564
+                },
+                "arguments": [
+                  {
+                    "type": "UnaryExpression",
+                    "operator": "-",
+                    "argument": {
+                      "type": "Literal",
+                      "value": 271821,
+                      "raw": "271821",
+                      "start": 2566,
+                      "end": 2572
+                    },
+                    "prefix": true,
+                    "start": 2565,
+                    "end": 2572
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 4,
+                    "raw": "4",
+                    "start": 2574,
+                    "end": 2575
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 19,
+                    "raw": "19",
+                    "start": 2577,
+                    "end": 2579
+                  }
+                ],
+                "start": 2542,
+                "end": 2580
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 2581,
+                "end": 2586
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2542,
+              "end": 2586
+            },
+            "arguments": [
+              {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 2591,
+                    "end": 2599
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "PlainDate",
+                    "start": 2600,
+                    "end": 2609
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 2591,
+                  "end": 2609
+                },
+                "arguments": [
+                  {
+                    "type": "UnaryExpression",
+                    "operator": "-",
+                    "argument": {
+                      "type": "Literal",
+                      "value": 271821,
+                      "raw": "271821",
+                      "start": 2611,
+                      "end": 2617
+                    },
+                    "prefix": true,
+                    "start": 2610,
+                    "end": 2617
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 4,
+                    "raw": "4",
+                    "start": 2619,
+                    "end": 2620
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 20,
+                    "raw": "20",
+                    "start": 2622,
+                    "end": 2624
+                  }
+                ],
+                "start": 2587,
+                "end": 2625
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 2629,
+                      "end": 2641
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "year",
+                      "raw": "\"year\"",
+                      "start": 2643,
+                      "end": 2649
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 2629,
+                    "end": 2649
+                  }
+                ],
+                "start": 2627,
+                "end": 2651
+              }
+            ],
+            "optional": false,
+            "start": 2542,
+            "end": 2652
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2656,
+            "end": 2657
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2659,
+            "end": 2660
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2662,
+            "end": 2663
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2665,
+            "end": 2666
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2668,
+            "end": 2669
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2671,
+            "end": 2672
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2674,
+            "end": 2675
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2677,
+            "end": 2678
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2680,
+            "end": 2681
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2683,
+            "end": 2684
+          },
+          {
+            "type": "Literal",
+            "value": "rounding with the negative outer bound of the nudge window at the minimum",
+            "raw": "\"rounding with the negative outer bound of the nudge window at the minimum\"",
+            "start": 2688,
+            "end": 2763
+          }
+        ],
+        "optional": false,
+        "start": 2508,
+        "end": 2765
+      },
+      "start": 2508,
+      "end": 2766
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "TemporalHelpers",
+            "start": 2819,
+            "end": 2834
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "assertDuration",
+            "start": 2835,
+            "end": 2849
+          },
+          "optional": false,
+          "computed": false,
+          "start": 2819,
+          "end": 2849
+        },
+        "arguments": [
+          {
+            "type": "CallExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 2857,
+                    "end": 2865
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "PlainDate",
+                    "start": 2866,
+                    "end": 2875
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 2857,
+                  "end": 2875
+                },
+                "arguments": [
+                  {
+                    "type": "UnaryExpression",
+                    "operator": "-",
+                    "argument": {
+                      "type": "Literal",
+                      "value": 271821,
+                      "raw": "271821",
+                      "start": 2877,
+                      "end": 2883
+                    },
+                    "prefix": true,
+                    "start": 2876,
+                    "end": 2883
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 5,
+                    "raw": "5",
+                    "start": 2885,
+                    "end": 2886
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 19,
+                    "raw": "19",
+                    "start": 2888,
+                    "end": 2890
+                  }
+                ],
+                "start": 2853,
+                "end": 2891
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "since",
+                "start": 2892,
+                "end": 2897
+              },
+              "optional": false,
+              "computed": false,
+              "start": 2853,
+              "end": 2897
+            },
+            "arguments": [
+              {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "MemberExpression",
+                  "object": {
+                    "type": "Identifier",
+                    "name": "Temporal",
+                    "start": 2902,
+                    "end": 2910
+                  },
+                  "property": {
+                    "type": "Identifier",
+                    "name": "PlainDate",
+                    "start": 2911,
+                    "end": 2920
+                  },
+                  "optional": false,
+                  "computed": false,
+                  "start": 2902,
+                  "end": 2920
+                },
+                "arguments": [
+                  {
+                    "type": "UnaryExpression",
+                    "operator": "-",
+                    "argument": {
+                      "type": "Literal",
+                      "value": 271821,
+                      "raw": "271821",
+                      "start": 2922,
+                      "end": 2928
+                    },
+                    "prefix": true,
+                    "start": 2921,
+                    "end": 2928
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 5,
+                    "raw": "5",
+                    "start": 2930,
+                    "end": 2931
+                  },
+                  {
+                    "type": "Literal",
+                    "value": 1,
+                    "raw": "1",
+                    "start": 2933,
+                    "end": 2934
+                  }
+                ],
+                "start": 2898,
+                "end": 2935
+              },
+              {
+                "type": "ObjectExpression",
+                "properties": [
+                  {
+                    "type": "Property",
+                    "kind": "init",
+                    "key": {
+                      "type": "Identifier",
+                      "name": "smallestUnit",
+                      "start": 2939,
+                      "end": 2951
+                    },
+                    "value": {
+                      "type": "Literal",
+                      "value": "month",
+                      "raw": "\"month\"",
+                      "start": 2953,
+                      "end": 2960
+                    },
+                    "method": false,
+                    "shorthand": false,
+                    "computed": false,
+                    "start": 2939,
+                    "end": 2960
+                  }
+                ],
+                "start": 2937,
+                "end": 2962
+              }
+            ],
+            "optional": false,
+            "start": 2853,
+            "end": 2963
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2967,
+            "end": 2968
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2970,
+            "end": 2971
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2973,
+            "end": 2974
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2976,
+            "end": 2977
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2979,
+            "end": 2980
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2982,
+            "end": 2983
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2985,
+            "end": 2986
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2988,
+            "end": 2989
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2991,
+            "end": 2992
+          },
+          {
+            "type": "Literal",
+            "value": 0,
+            "raw": "0",
+            "start": 2994,
+            "end": 2995
+          },
+          {
+            "type": "Literal",
+            "value": "rounding with the negative outer bound of the nudge window at the minimum",
+            "raw": "\"rounding with the negative outer bound of the nudge window at the minimum\"",
+            "start": 2999,
+            "end": 3074
+          }
+        ],
+        "optional": false,
+        "start": 2819,
+        "end": 3076
+      },
+      "start": 2819,
+      "end": 3077
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 3078
+}

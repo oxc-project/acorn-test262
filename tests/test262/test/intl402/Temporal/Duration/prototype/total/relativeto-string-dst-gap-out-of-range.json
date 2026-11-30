@@ -1,0 +1,169 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 388,
+            "end": 394
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 395,
+            "end": 401
+          },
+          "optional": false,
+          "computed": false,
+          "start": 388,
+          "end": 401
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 405,
+            "end": 415
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Temporal",
+                      "start": 429,
+                      "end": 437
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "Duration",
+                      "start": 438,
+                      "end": 446
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 429,
+                    "end": 446
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": 1,
+                      "raw": "1",
+                      "start": 447,
+                      "end": 448
+                    }
+                  ],
+                  "start": 425,
+                  "end": 449
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "total",
+                  "start": 450,
+                  "end": 455
+                },
+                "optional": false,
+                "computed": false,
+                "start": 425,
+                "end": 455
+              },
+              "arguments": [
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "unit",
+                        "start": 458,
+                        "end": 462
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "years",
+                        "raw": "\"years\"",
+                        "start": 464,
+                        "end": 471
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 458,
+                      "end": 471
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "relativeTo",
+                        "start": 473,
+                        "end": 483
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "+275760-10-05T02:30[Australia/Sydney]",
+                        "raw": "\"+275760-10-05T02:30[Australia/Sydney]\"",
+                        "start": 485,
+                        "end": 524
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 473,
+                      "end": 524
+                    }
+                  ],
+                  "start": 456,
+                  "end": 526
+                }
+              ],
+              "optional": false,
+              "start": 425,
+              "end": 527
+            },
+            "id": null,
+            "generator": false,
+            "start": 419,
+            "end": 527
+          },
+          {
+            "type": "Literal",
+            "value": "relativeTo string is outside the representable range",
+            "raw": "\"relativeTo string is outside the representable range\"",
+            "start": 531,
+            "end": 585
+          }
+        ],
+        "optional": false,
+        "start": 388,
+        "end": 587
+      },
+      "start": 388,
+      "end": 588
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 589
+}

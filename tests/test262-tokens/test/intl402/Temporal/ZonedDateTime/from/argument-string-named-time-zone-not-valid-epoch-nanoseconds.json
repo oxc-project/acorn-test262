@@ -1,0 +1,302 @@
+[
+  {
+    "type": "Keyword",
+    "value": "const",
+    "start": 308,
+    "end": 313
+  },
+  {
+    "type": "Identifier",
+    "value": "invalidStrings",
+    "start": 314,
+    "end": 328
+  },
+  {
+    "type": "Punctuator",
+    "value": "=",
+    "start": 329,
+    "end": 330
+  },
+  {
+    "type": "Punctuator",
+    "value": "[",
+    "start": 331,
+    "end": 332
+  },
+  {
+    "type": "String",
+    "value": "\"-271821-04-20[Asia/Tokyo]\"",
+    "start": 335,
+    "end": 362
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 362,
+    "end": 363
+  },
+  {
+    "type": "String",
+    "value": "\"-271821-04-20T00:00[Asia/Tokyo]\"",
+    "start": 366,
+    "end": 399
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 399,
+    "end": 400
+  },
+  {
+    "type": "String",
+    "value": "\"-271821-04-20T04:59:59.999999999[Etc/GMT-5]\"",
+    "start": 403,
+    "end": 448
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 448,
+    "end": 449
+  },
+  {
+    "type": "String",
+    "value": "\"+275760-09-13[America/New_York]\"",
+    "start": 452,
+    "end": 485
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 485,
+    "end": 486
+  },
+  {
+    "type": "String",
+    "value": "\"+275760-09-13T00:00[America/New_York]\"",
+    "start": 489,
+    "end": 528
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 528,
+    "end": 529
+  },
+  {
+    "type": "String",
+    "value": "\"+275760-09-12T19:00:00.000000001[Etc/GMT+5]\"",
+    "start": 532,
+    "end": 577
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 577,
+    "end": 578
+  },
+  {
+    "type": "Punctuator",
+    "value": "]",
+    "start": 579,
+    "end": 580
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 580,
+    "end": 581
+  },
+  {
+    "type": "Keyword",
+    "value": "for",
+    "start": 583,
+    "end": 586
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 587,
+    "end": 588
+  },
+  {
+    "type": "Keyword",
+    "value": "const",
+    "start": 588,
+    "end": 593
+  },
+  {
+    "type": "Identifier",
+    "value": "arg",
+    "start": 594,
+    "end": 597
+  },
+  {
+    "type": "Identifier",
+    "value": "of",
+    "start": 598,
+    "end": 600
+  },
+  {
+    "type": "Identifier",
+    "value": "invalidStrings",
+    "start": 601,
+    "end": 615
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 615,
+    "end": 616
+  },
+  {
+    "type": "Punctuator",
+    "value": "{",
+    "start": 617,
+    "end": 618
+  },
+  {
+    "type": "Identifier",
+    "value": "assert",
+    "start": 621,
+    "end": 627
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 627,
+    "end": 628
+  },
+  {
+    "type": "Identifier",
+    "value": "throws",
+    "start": 628,
+    "end": 634
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 634,
+    "end": 635
+  },
+  {
+    "type": "Identifier",
+    "value": "RangeError",
+    "start": 640,
+    "end": 650
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 650,
+    "end": 651
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 656,
+    "end": 657
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 657,
+    "end": 658
+  },
+  {
+    "type": "Punctuator",
+    "value": "=>",
+    "start": 659,
+    "end": 661
+  },
+  {
+    "type": "Identifier",
+    "value": "Temporal",
+    "start": 662,
+    "end": 670
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 670,
+    "end": 671
+  },
+  {
+    "type": "Identifier",
+    "value": "ZonedDateTime",
+    "start": 671,
+    "end": 684
+  },
+  {
+    "type": "Punctuator",
+    "value": ".",
+    "start": 684,
+    "end": 685
+  },
+  {
+    "type": "Identifier",
+    "value": "from",
+    "start": 685,
+    "end": 689
+  },
+  {
+    "type": "Punctuator",
+    "value": "(",
+    "start": 689,
+    "end": 690
+  },
+  {
+    "type": "Identifier",
+    "value": "arg",
+    "start": 690,
+    "end": 693
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 693,
+    "end": 694
+  },
+  {
+    "type": "Punctuator",
+    "value": ",",
+    "start": 694,
+    "end": 695
+  },
+  {
+    "type": "Template",
+    "value": "`exact time of \"${",
+    "start": 700,
+    "end": 718
+  },
+  {
+    "type": "Identifier",
+    "value": "arg",
+    "start": 718,
+    "end": 721
+  },
+  {
+    "type": "Template",
+    "value": "}\" is outside the representable range of ZonedDateTime`",
+    "start": 721,
+    "end": 776
+  },
+  {
+    "type": "Punctuator",
+    "value": ")",
+    "start": 779,
+    "end": 780
+  },
+  {
+    "type": "Punctuator",
+    "value": ";",
+    "start": 780,
+    "end": 781
+  },
+  {
+    "type": "Punctuator",
+    "value": "}",
+    "start": 782,
+    "end": 783
+  }
+]

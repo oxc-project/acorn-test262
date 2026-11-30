@@ -10,19 +10,19 @@
           "object": {
             "type": "Identifier",
             "name": "assert",
-            "start": 297,
-            "end": 303
+            "start": 292,
+            "end": 298
           },
           "property": {
             "type": "Identifier",
             "name": "sameValue",
-            "start": 304,
-            "end": 313
+            "start": 299,
+            "end": 308
           },
           "optional": false,
           "computed": false,
-          "start": 297,
-          "end": 313
+          "start": 292,
+          "end": 308
         },
         "arguments": [
           {
@@ -32,19 +32,19 @@
               "object": {
                 "type": "Identifier",
                 "name": "Symbol",
-                "start": 314,
-                "end": 320
+                "start": 309,
+                "end": 315
               },
               "property": {
                 "type": "Identifier",
                 "name": "keyFor",
-                "start": 321,
-                "end": 327
+                "start": 316,
+                "end": 322
               },
               "optional": false,
               "computed": false,
-              "start": 314,
-              "end": 327
+              "start": 309,
+              "end": 322
             },
             "arguments": [
               {
@@ -52,42 +52,42 @@
                 "object": {
                   "type": "Identifier",
                   "name": "Symbol",
-                  "start": 328,
-                  "end": 334
+                  "start": 323,
+                  "end": 329
                 },
                 "property": {
                   "type": "Identifier",
-                  "name": "asyncDispose",
-                  "start": 335,
-                  "end": 347
+                  "name": "dispose",
+                  "start": 330,
+                  "end": 337
                 },
                 "optional": false,
                 "computed": false,
-                "start": 328,
-                "end": 347
+                "start": 323,
+                "end": 337
               }
             ],
             "optional": false,
-            "start": 314,
-            "end": 348
+            "start": 309,
+            "end": 338
           },
           {
             "type": "Identifier",
             "name": "undefined",
-            "start": 350,
-            "end": 359
+            "start": 340,
+            "end": 349
           }
         ],
         "optional": false,
-        "start": 297,
-        "end": 360
+        "start": 292,
+        "end": 350
       },
-      "start": 297,
-      "end": 361
+      "start": 292,
+      "end": 351
     }
   ],
   "sourceType": "script",
   "hashbang": null,
   "start": 0,
-  "end": 362
+  "end": 352
 }

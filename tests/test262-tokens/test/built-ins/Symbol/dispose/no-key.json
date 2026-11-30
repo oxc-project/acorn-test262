@@ -2,97 +2,97 @@
   {
     "type": "Identifier",
     "value": "assert",
-    "start": 297,
-    "end": 303
+    "start": 292,
+    "end": 298
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 303,
-    "end": 304
+    "start": 298,
+    "end": 299
   },
   {
     "type": "Identifier",
     "value": "sameValue",
-    "start": 304,
-    "end": 313
+    "start": 299,
+    "end": 308
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 313,
-    "end": 314
+    "start": 308,
+    "end": 309
   },
   {
     "type": "Identifier",
     "value": "Symbol",
-    "start": 314,
-    "end": 320
+    "start": 309,
+    "end": 315
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 320,
-    "end": 321
+    "start": 315,
+    "end": 316
   },
   {
     "type": "Identifier",
     "value": "keyFor",
-    "start": 321,
-    "end": 327
+    "start": 316,
+    "end": 322
   },
   {
     "type": "Punctuator",
     "value": "(",
-    "start": 327,
-    "end": 328
+    "start": 322,
+    "end": 323
   },
   {
     "type": "Identifier",
     "value": "Symbol",
-    "start": 328,
-    "end": 334
+    "start": 323,
+    "end": 329
   },
   {
     "type": "Punctuator",
     "value": ".",
-    "start": 334,
-    "end": 335
+    "start": 329,
+    "end": 330
   },
   {
     "type": "Identifier",
-    "value": "asyncDispose",
-    "start": 335,
-    "end": 347
+    "value": "dispose",
+    "start": 330,
+    "end": 337
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 347,
-    "end": 348
+    "start": 337,
+    "end": 338
   },
   {
     "type": "Punctuator",
     "value": ",",
-    "start": 348,
-    "end": 349
+    "start": 338,
+    "end": 339
   },
   {
     "type": "Identifier",
     "value": "undefined",
-    "start": 350,
-    "end": 359
+    "start": 340,
+    "end": 349
   },
   {
     "type": "Punctuator",
     "value": ")",
-    "start": 359,
-    "end": 360
+    "start": 349,
+    "end": 350
   },
   {
     "type": "Punctuator",
     "value": ";",
-    "start": 360,
-    "end": 361
+    "start": 350,
+    "end": 351
   }
 ]

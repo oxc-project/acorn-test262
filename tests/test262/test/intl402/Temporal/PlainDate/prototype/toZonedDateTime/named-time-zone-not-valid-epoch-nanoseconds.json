@@ -1,0 +1,844 @@
+{
+  "type": "Program",
+  "body": [
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "min",
+            "start": 356,
+            "end": 359
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 366,
+                "end": 374
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PlainDate",
+                "start": 375,
+                "end": 384
+              },
+              "optional": false,
+              "computed": false,
+              "start": 366,
+              "end": 384
+            },
+            "arguments": [
+              {
+                "type": "UnaryExpression",
+                "operator": "-",
+                "argument": {
+                  "type": "Literal",
+                  "value": 271821,
+                  "raw": "271821",
+                  "start": 386,
+                  "end": 392
+                },
+                "prefix": true,
+                "start": 385,
+                "end": 392
+              },
+              {
+                "type": "Literal",
+                "value": 4,
+                "raw": "4",
+                "start": 394,
+                "end": 395
+              },
+              {
+                "type": "Literal",
+                "value": 20,
+                "raw": "20",
+                "start": 397,
+                "end": 399
+              }
+            ],
+            "start": 362,
+            "end": 400
+          },
+          "start": 356,
+          "end": 400
+        }
+      ],
+      "start": 350,
+      "end": 401
+    },
+    {
+      "type": "VariableDeclaration",
+      "kind": "const",
+      "declarations": [
+        {
+          "type": "VariableDeclarator",
+          "id": {
+            "type": "Identifier",
+            "name": "max",
+            "start": 408,
+            "end": 411
+          },
+          "init": {
+            "type": "NewExpression",
+            "callee": {
+              "type": "MemberExpression",
+              "object": {
+                "type": "Identifier",
+                "name": "Temporal",
+                "start": 418,
+                "end": 426
+              },
+              "property": {
+                "type": "Identifier",
+                "name": "PlainDate",
+                "start": 427,
+                "end": 436
+              },
+              "optional": false,
+              "computed": false,
+              "start": 418,
+              "end": 436
+            },
+            "arguments": [
+              {
+                "type": "Literal",
+                "value": 275760,
+                "raw": "275760",
+                "start": 437,
+                "end": 443
+              },
+              {
+                "type": "Literal",
+                "value": 9,
+                "raw": "9",
+                "start": 445,
+                "end": 446
+              },
+              {
+                "type": "Literal",
+                "value": 13,
+                "raw": "13",
+                "start": 448,
+                "end": 450
+              }
+            ],
+            "start": 414,
+            "end": 451
+          },
+          "start": 408,
+          "end": 451
+        }
+      ],
+      "start": 402,
+      "end": 452
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 454,
+            "end": 460
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 461,
+            "end": 467
+          },
+          "optional": false,
+          "computed": false,
+          "start": 454,
+          "end": 467
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 471,
+            "end": 481
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "min",
+                  "start": 491,
+                  "end": 494
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "toZonedDateTime",
+                  "start": 495,
+                  "end": 510
+                },
+                "optional": false,
+                "computed": false,
+                "start": 491,
+                "end": 510
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "Asia/Tokyo",
+                  "raw": "\"Asia/Tokyo\"",
+                  "start": 511,
+                  "end": 523
+                }
+              ],
+              "optional": false,
+              "start": 491,
+              "end": 524
+            },
+            "id": null,
+            "generator": false,
+            "start": 485,
+            "end": 524
+          },
+          {
+            "type": "Literal",
+            "value": "start of day before the lower limit (Asia/Tokyo)",
+            "raw": "\"start of day before the lower limit (Asia/Tokyo)\"",
+            "start": 528,
+            "end": 578
+          }
+        ],
+        "optional": false,
+        "start": 454,
+        "end": 580
+      },
+      "start": 454,
+      "end": 581
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 583,
+            "end": 589
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 590,
+            "end": 596
+          },
+          "optional": false,
+          "computed": false,
+          "start": 583,
+          "end": 596
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 600,
+            "end": 610
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "min",
+                  "start": 620,
+                  "end": 623
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "toZonedDateTime",
+                  "start": 624,
+                  "end": 639
+                },
+                "optional": false,
+                "computed": false,
+                "start": 620,
+                "end": 639
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "Etc/GMT-5",
+                  "raw": "\"Etc/GMT-5\"",
+                  "start": 640,
+                  "end": 651
+                }
+              ],
+              "optional": false,
+              "start": 620,
+              "end": 652
+            },
+            "id": null,
+            "generator": false,
+            "start": 614,
+            "end": 652
+          },
+          {
+            "type": "Literal",
+            "value": "start of day before the lower limit (Etc/GMT-5)",
+            "raw": "\"start of day before the lower limit (Etc/GMT-5)\"",
+            "start": 656,
+            "end": 705
+          }
+        ],
+        "optional": false,
+        "start": 583,
+        "end": 707
+      },
+      "start": 583,
+      "end": 708
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 710,
+            "end": 716
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 717,
+            "end": 723
+          },
+          "optional": false,
+          "computed": false,
+          "start": 710,
+          "end": 723
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 727,
+            "end": 737
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "min",
+                  "start": 747,
+                  "end": 750
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "toZonedDateTime",
+                  "start": 751,
+                  "end": 766
+                },
+                "optional": false,
+                "computed": false,
+                "start": 747,
+                "end": 766
+              },
+              "arguments": [
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "timeZone",
+                        "start": 773,
+                        "end": 781
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "Etc/GMT-5",
+                        "raw": "\"Etc/GMT-5\"",
+                        "start": 783,
+                        "end": 794
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 773,
+                      "end": 794
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "plainTime",
+                        "start": 800,
+                        "end": 809
+                      },
+                      "value": {
+                        "type": "NewExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "Temporal",
+                            "start": 815,
+                            "end": 823
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "PlainTime",
+                            "start": 824,
+                            "end": 833
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 815,
+                          "end": 833
+                        },
+                        "arguments": [
+                          {
+                            "type": "Literal",
+                            "value": 4,
+                            "raw": "4",
+                            "start": 834,
+                            "end": 835
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 59,
+                            "raw": "59",
+                            "start": 837,
+                            "end": 839
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 59,
+                            "raw": "59",
+                            "start": 841,
+                            "end": 843
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 999,
+                            "raw": "999",
+                            "start": 845,
+                            "end": 848
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 999,
+                            "raw": "999",
+                            "start": 850,
+                            "end": 853
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 999,
+                            "raw": "999",
+                            "start": 855,
+                            "end": 858
+                          }
+                        ],
+                        "start": 811,
+                        "end": 859
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 800,
+                      "end": 859
+                    }
+                  ],
+                  "start": 767,
+                  "end": 864
+                }
+              ],
+              "optional": false,
+              "start": 747,
+              "end": 865
+            },
+            "id": null,
+            "generator": false,
+            "start": 741,
+            "end": 865
+          },
+          {
+            "type": "Literal",
+            "value": "wall-clock time one nanosecond before the lower limit",
+            "raw": "\"wall-clock time one nanosecond before the lower limit\"",
+            "start": 869,
+            "end": 924
+          }
+        ],
+        "optional": false,
+        "start": 710,
+        "end": 926
+      },
+      "start": 710,
+      "end": 927
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 929,
+            "end": 935
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 936,
+            "end": 942
+          },
+          "optional": false,
+          "computed": false,
+          "start": 929,
+          "end": 942
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 946,
+            "end": 956
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "Identifier",
+                  "name": "max",
+                  "start": 966,
+                  "end": 969
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "toZonedDateTime",
+                  "start": 970,
+                  "end": 985
+                },
+                "optional": false,
+                "computed": false,
+                "start": 966,
+                "end": 985
+              },
+              "arguments": [
+                {
+                  "type": "Literal",
+                  "value": "America/New_York",
+                  "raw": "\"America/New_York\"",
+                  "start": 986,
+                  "end": 1004
+                }
+              ],
+              "optional": false,
+              "start": 966,
+              "end": 1005
+            },
+            "id": null,
+            "generator": false,
+            "start": 960,
+            "end": 1005
+          },
+          {
+            "type": "Literal",
+            "value": "start of day after the upper limit (America/New_York)",
+            "raw": "\"start of day after the upper limit (America/New_York)\"",
+            "start": 1009,
+            "end": 1064
+          }
+        ],
+        "optional": false,
+        "start": 929,
+        "end": 1066
+      },
+      "start": 929,
+      "end": 1067
+    },
+    {
+      "type": "ExpressionStatement",
+      "expression": {
+        "type": "CallExpression",
+        "callee": {
+          "type": "MemberExpression",
+          "object": {
+            "type": "Identifier",
+            "name": "assert",
+            "start": 1069,
+            "end": 1075
+          },
+          "property": {
+            "type": "Identifier",
+            "name": "throws",
+            "start": 1076,
+            "end": 1082
+          },
+          "optional": false,
+          "computed": false,
+          "start": 1069,
+          "end": 1082
+        },
+        "arguments": [
+          {
+            "type": "Identifier",
+            "name": "RangeError",
+            "start": 1086,
+            "end": 1096
+          },
+          {
+            "type": "ArrowFunctionExpression",
+            "expression": true,
+            "async": false,
+            "params": [],
+            "body": {
+              "type": "CallExpression",
+              "callee": {
+                "type": "MemberExpression",
+                "object": {
+                  "type": "NewExpression",
+                  "callee": {
+                    "type": "MemberExpression",
+                    "object": {
+                      "type": "Identifier",
+                      "name": "Temporal",
+                      "start": 1110,
+                      "end": 1118
+                    },
+                    "property": {
+                      "type": "Identifier",
+                      "name": "PlainDate",
+                      "start": 1119,
+                      "end": 1128
+                    },
+                    "optional": false,
+                    "computed": false,
+                    "start": 1110,
+                    "end": 1128
+                  },
+                  "arguments": [
+                    {
+                      "type": "Literal",
+                      "value": 275760,
+                      "raw": "275760",
+                      "start": 1129,
+                      "end": 1135
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 9,
+                      "raw": "9",
+                      "start": 1137,
+                      "end": 1138
+                    },
+                    {
+                      "type": "Literal",
+                      "value": 12,
+                      "raw": "12",
+                      "start": 1140,
+                      "end": 1142
+                    }
+                  ],
+                  "start": 1106,
+                  "end": 1143
+                },
+                "property": {
+                  "type": "Identifier",
+                  "name": "toZonedDateTime",
+                  "start": 1144,
+                  "end": 1159
+                },
+                "optional": false,
+                "computed": false,
+                "start": 1106,
+                "end": 1159
+              },
+              "arguments": [
+                {
+                  "type": "ObjectExpression",
+                  "properties": [
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "timeZone",
+                        "start": 1166,
+                        "end": 1174
+                      },
+                      "value": {
+                        "type": "Literal",
+                        "value": "Etc/GMT+5",
+                        "raw": "\"Etc/GMT+5\"",
+                        "start": 1176,
+                        "end": 1187
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 1166,
+                      "end": 1187
+                    },
+                    {
+                      "type": "Property",
+                      "kind": "init",
+                      "key": {
+                        "type": "Identifier",
+                        "name": "plainTime",
+                        "start": 1193,
+                        "end": 1202
+                      },
+                      "value": {
+                        "type": "NewExpression",
+                        "callee": {
+                          "type": "MemberExpression",
+                          "object": {
+                            "type": "Identifier",
+                            "name": "Temporal",
+                            "start": 1208,
+                            "end": 1216
+                          },
+                          "property": {
+                            "type": "Identifier",
+                            "name": "PlainTime",
+                            "start": 1217,
+                            "end": 1226
+                          },
+                          "optional": false,
+                          "computed": false,
+                          "start": 1208,
+                          "end": 1226
+                        },
+                        "arguments": [
+                          {
+                            "type": "Literal",
+                            "value": 19,
+                            "raw": "19",
+                            "start": 1227,
+                            "end": 1229
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 0,
+                            "raw": "0",
+                            "start": 1231,
+                            "end": 1232
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 0,
+                            "raw": "0",
+                            "start": 1234,
+                            "end": 1235
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 0,
+                            "raw": "0",
+                            "start": 1237,
+                            "end": 1238
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 0,
+                            "raw": "0",
+                            "start": 1240,
+                            "end": 1241
+                          },
+                          {
+                            "type": "Literal",
+                            "value": 1,
+                            "raw": "1",
+                            "start": 1243,
+                            "end": 1244
+                          }
+                        ],
+                        "start": 1204,
+                        "end": 1245
+                      },
+                      "method": false,
+                      "shorthand": false,
+                      "computed": false,
+                      "start": 1193,
+                      "end": 1245
+                    }
+                  ],
+                  "start": 1160,
+                  "end": 1250
+                }
+              ],
+              "optional": false,
+              "start": 1106,
+              "end": 1251
+            },
+            "id": null,
+            "generator": false,
+            "start": 1100,
+            "end": 1251
+          },
+          {
+            "type": "Literal",
+            "value": "wall-clock time one nanosecond after the upper limit",
+            "raw": "\"wall-clock time one nanosecond after the upper limit\"",
+            "start": 1255,
+            "end": 1309
+          }
+        ],
+        "optional": false,
+        "start": 1069,
+        "end": 1311
+      },
+      "start": 1069,
+      "end": 1312
+    }
+  ],
+  "sourceType": "script",
+  "hashbang": null,
+  "start": 0,
+  "end": 1313
+}
